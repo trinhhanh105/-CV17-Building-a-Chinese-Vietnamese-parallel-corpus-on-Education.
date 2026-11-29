@@ -13,6 +13,7 @@
   2. **Nguyễn Thanh Nguyên** — MSSV: `24127468`
 * **Đề tài:** `[CV17]` Xây dựng kho ngữ liệu song ngữ Hán – Việt chủ đề Giáo dục (*Building a Chinese–Vietnamese parallel corpus on Education*)
 * **Phạm vi dữ liệu nguồn:** 05 tác phẩm thư tịch khoa bảng và văn hiến giáo dục cổ (tổng cộng **835 trang PDF**)
+* **Kho lưu trữ GitHub:** [https://github.com/trinhhanh105/-CV17-Building-a-Chinese-Vietnamese-parallel-corpus-on-Education.](https://github.com/trinhhanh105/-CV17-Building-a-Chinese-Vietnamese-parallel-corpus-on-Education.)
 
 ---
 
@@ -135,6 +136,8 @@ Toàn bộ dữ liệu của 5 tác phẩm đã vượt qua kiểm định tự 
 ---
 
 ## 5. CẤU TRÚC THƯ MỤC VÀ SẢN PHẨM BÀN GIAO
+
+Toàn bộ mã nguồn, dữ liệu song ngữ và hồ sơ kiểm định được lưu trữ công khai tại GitHub: [https://github.com/trinhhanh105/-CV17-Building-a-Chinese-Vietnamese-parallel-corpus-on-Education.](https://github.com/trinhhanh105/-CV17-Building-a-Chinese-Vietnamese-parallel-corpus-on-Education.)
 
 ```text
 Lab01/
