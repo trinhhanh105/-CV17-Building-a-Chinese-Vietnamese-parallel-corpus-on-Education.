@@ -1,0 +1,19 @@
+# Python virtual environment & bytecode
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Non-deliverable root files (excluded per Section 5 of BAO_CAO_TONG_KET_CV17_Group_1.md)
+/BAO_CAO_NGHIEM_THU_CV17.md
+/check_pages.py
+
+# Office / OS / IDE temporary files
+~$*.xlsx
+~$*.docx
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

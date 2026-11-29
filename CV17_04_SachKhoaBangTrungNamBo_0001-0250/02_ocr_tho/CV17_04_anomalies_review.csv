@@ -1,0 +1,36 @@
+﻿id,code,page,type,viet_raw,han_raw,n_img,corrupt_detail,vn_syllables,han_slots,crop_path,recovered_char,han_final,status
+1,CV17_04,57,INLINE_IMG,1. Võ Văn Hiệu,武 文[IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_001_P057.png,斆,武文斆,CONFIRMED
+2,CV17_04,74,INLINE_IMG,2. Trần Văn Dự,陳 文 [IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_002_P074.png,璵,陳文璵,CONFIRMED
+3,CV17_04,75,INLINE_IMG,Nguyễn Duy Hiệu,阮 惟 [IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_003_P075.png,斆,阮惟斆,CONFIRMED
+4,CV17_04,87,INLINE_IMG,Tạ Tương,謝[IMG],1,,2,2,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_004_P087.png,瓖,謝瓖,CONFIRMED
+5,CV17_04,92,INLINE_IMG,1. Nguyễn Đức Hoan,阮 德[IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_005_P092.png,懽,阮德懽,CONFIRMED
+6,CV17_04,102,INLINE_IMG,Nguyễn Hàm,阮[IMG],1,,2,2,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_006_P102.png,諴,阮諴,CONFIRMED
+7,CV17_04,107,INLINE_IMG,2.Hoàng Trọng Tự,黃 仲[IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_007_P107.png,嗣,黃仲嗣,CONFIRMED
+8,CV17_04,113,INLINE_IMG,1. Thân Trọng Tiết,申 仲 [IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_008_P113.png,㦢,申仲㦢,CONFIRMED
+9,CV17_04,113,INLINE_IMG,(Sau đổi thành Nguyễn Lâm ),阮 [IMG],1,,2,2,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_009_P113.png,箖,阮箖,CONFIRMED (sửa mã đúng 竹+林 = 箖 U+7B96)
+10,CV17_04,119,INLINE_IMG,Tôn Thất Thiệm,尊 室[IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_010_P119.png,煔,尊室煔,CONFIRMED (khớp từng nét 炎+舌 = 煔 U+7154)
+11,CV17_04,159,INLINE_IMG,6. Trần Văn Điển,陳 文[IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_011_P159.png,𥮏,陳文𥮏,CONFIRMED
+12,CV17_04,159,INLINE_IMG,8. Nguyễn Thúc Ôn,阮 叔 [IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_012_P159.png,瑥,阮叔瑥,CONFIRMED
+13,CV17_04,163,INLINE_IMG,2. Phạm Thúc,范 [IMG],1,,2,2,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_013_P163.png,琡,范琡,CONFIRMED
+14,CV17_04,168,INLINE_IMG,(Sau đổi thành Nguyễn Hữu Thảng ),阮 有 [IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_014_P168.png,𧩡,阮有𧩡,CONFIRMED
+15,CV17_04,179,INLINE_IMG,3. Nguyễn Phong,阮[IMG],1,,2,2,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_015_P179.png,僼,阮僼,CONFIRMED
+16,CV17_04,180,INLINE_IMG,7. Phạm Văn Nga,范 文[IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_016_P180.png,誐,范文誐,CONFIRMED
+17,CV17_04,182,INLINE_IMG,2. Nguyễn Hân,阮[IMG],1,,2,2,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_017_P182.png,劤,阮劤,CONFIRMED
+18,CV17_04,187,INLINE_IMG,3. Trương Giao,張[IMG],1,,2,2,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_018_P187.png,珓,張珓,CONFIRMED
+19,CV17_04,187,INLINE_IMG,5. Bùi Dự,裴 [IMG],1,,2,2,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_019_P187.png,璵,裴璵,CONFIRMED
+20,CV17_04,189,INLINE_IMG,11. Trương Quang Kỳ,張 光[IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_020_P189.png,愭,張光愭,CONFIRMED
+21,CV17_04,193,INLINE_IMG,13. Phạm Khuếch,范[IMG],1,,2,2,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_021_P193.png,擴,范擴,CONFIRMED
+22,CV17_04,194,INLINE_IMG,1. Tạ Hàm,謝[IMG],1,,2,2,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_022_P194.png,瑊,謝瑊,CONFIRMED
+23,CV17_04,197,INLINE_IMG,12. Nguyễn Vụ,阮 [IMG],1,,2,2,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_023_P197.png,敄,阮敄,CONFIRMED
+24,CV17_04,198,INLINE_IMG,17. Trần Lê Hàm,陳 黎 [IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_024_P198.png,諴,陳黎諴,CONFIRMED
+25,CV17_04,200,INLINE_IMG,2. Dương Tự Trác,楊 嗣[IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_025_P200.png,琸,楊嗣琸,CONFIRMED
+26,CV17_04,204,INLINE_IMG,16. Lê Bá Dự,黎 伯 [IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_026_P204.png,璵,黎伯璵,CONFIRMED
+27,CV17_04,205,INLINE_IMG,2. Trần Quý Hàm,陳 季 [IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_027_P205.png,諴,陳季諴,CONFIRMED
+28,CV17_04,217,INLINE_IMG,4. Nguyễn Bổng,阮 [IMG],1,,2,2,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_028_P217.png,琫,阮琫,CONFIRMED
+29,CV17_04,217,INLINE_IMG,5. Nguyễn Dị,阮 [IMG],1,,2,2,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_029_P217.png,禩,阮禩,CONFIRMED
+30,CV17_04,221,INLINE_IMG,3. Ưng Khang,膺 [IMG],1,,2,2,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_030_P221.png,漮,膺漮,CONFIRMED
+31,CV17_04,222,INLINE_IMG,7. Bùi Phụ Nghiệp,裴 輔 [IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_031_P222.png,澲,裴輔澲,CONFIRMED
+32,CV17_04,222,INLINE_IMG,8. Phạm Đình Giáp,范 廷 [IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_032_P222.png,玾,范廷玾,CONFIRMED
+33,CV17_04,227,INLINE_IMG,4. Lý Nguyễn Hào,李 阮 [IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_033_P227.png,儫,李阮儫,CONFIRMED
+34,CV17_04,229,INLINE_IMG,2. Đoàn Bá Trinh,段 伯 [IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_034_P229.png,寊,段伯寊,CONFIRMED
+35,CV17_04,233,INLINE_IMG,3. Thân Văn Soạn,申 文 [IMG],1,,3,3,CV17_04_SachKhoaBangTrungNamBo_0001-0250\02_ocr_tho\crops\CV17_04_anom_035_P233.png,㦏,申文㦏,CONFIRMED

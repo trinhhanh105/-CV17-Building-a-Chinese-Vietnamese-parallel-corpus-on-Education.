@@ -1,0 +1,39 @@
+﻿pair_id,han_page,viet_page,align_type,han,viet,note
+1,P0283,P0280,1-1,仁愛神祠譜錄,Phả ghi về ngôi đền thờ thần ở Nhân Ái,Tiêu đề bài
+2,P0283,P0280,1-1,神姓杜諱敬修，吾邑雲耕仁愛村人也。,"Thần họ Đỗ tên huý là Kính Tu, là người thôn Nhân Ái, xã Vân Canh thuộc ấp ta.",OK
+3,P0283,P0280,1-1,仕李朝歷官至入內檢校太尉輔國，賜國姓。,"Làm quan ở triều Lý đến chức Nhập nội Kiểm hiệu Thái uý, giúp nước lập được nhiều công lao, nên được ban quốc tính.",Bản dịch diễn giải nhẹ '輔國'
+4,P0283,P0280,1-1,英尊末，歷典樞曹，隨蘇憲誠輔政，撫綏鎮定，預有勳勞。,"Vào cuối đời vua Lý Anh Tông giữ chức Khu tào theo Tô Hiến Thành giúp việc chính sự, giữ yên đất nước có công lao đóng góp.",OK
+5,P0283,P0280,1-1,高尊貞符七年，為帝師。,"Năm Trinh Phù thứ 7 đời vua Cao Tông, ông được cử vào dạy học cho nhà vua.",OK
+6,P0283,P0280,1-1,辰帝年幼，昭靈太后內懷廢立之心，,"Bấy giờ nhà vua còn nhỏ tuổi, Thái hậu Chiêu Linh trong bụng luôn lo việc phế lập,",Rule 3B: tách mệnh đề 1/2
+7,P0283,P0280,1-1,公內侍帷幄，外教民忠孝，太后不敢萌異圖。,"còn ông bên trong thì lo việc quân cơ, bên ngoài thì khuyên dân trung hiếu, Thái hậu không dám có mưu tính gì khác.",Rule 3B: tách mệnh đề 2/2
+8,P0283,P0280,1-1,天嘉寶祐二年，大黃江（大黃後改長安府，今屬寧平省）費郎叛。,"Năm Thiên Gia Bảo Hựu thứ 2, Phí Lang làm phản ở sông Đại Hoàng (Đại Hoàng sau đổi là Phủ Trường An, nay thuộc tỉnh Ninh Bình).",Kèm giáp chú 2 hàng
+9,P0283,P0280,1-1,三年春，公屢討之，不克。,"Mùa xuân năm thứ 3, ông nhiều lần đánh nhưng không được.",OK
+10,P0283-P0284,P0280,1-1,治平龍應二年，帝不豫，召受顧命立惠尊。,"Năm Long Ứng Trị Bình thứ 2, Hoàng đế sức yếu không dự triều chính, bèn mời các quan cố mệnh đại thần đến lập Lý Huệ Tông lên ngôi.",Nối qua P283→P284
+11,P0284,P0280,1-1,謹案：邑老傳聞，公吾產也，杜姓，登李朝太學生，歷官入內檢校太尉輔國（李朝官制，治民之官為內職，曰輔國太尉；猶宰相之官為外職，曰太尉，不著輔國銜）。,"Cẩn án: Ông họ Đỗ được là Thái học sinh triều Lý, làm quan đến Nội kiểm hiệu Thái uý phụ quốc (ở triều Lý các vị quan giữ chức quan chế trị dân là nội chức được gọi là Phụ quốc Thái uý, còn quan Tể tướng là ngoại chức gọi là Thái uý, không được hàm Phụ quốc).",Kèm giáp chú 2 hàng
+12,P0284,P0280,1-1,當時主少國疑，權佞志潛移鼎。,"Bấy giờ vua thì còn nhỏ, các viên quyền thần trong nước thì hình như đều có âm mưu thay đổi ngôi vua.",OK
+13,P0284,P0280,1-1,公以顧命大位，素剛直，群小憚之。,"Ông với cương vị là đại thần chịu mệnh ủy thác, vốn rất cương trực, nên bọn họ có chút e ngại.",Rule 3B: tách từ câu ghép dài #12 (1/5)
+14,P0284,P0280-P0281,1-1,因公方開沉洞小溪通銳江，誣構為陰有異圖。,"Nhân có việc mở khe suối nhỏ ở động Trầm thông với sông Nhuệ, nên có người vì có những tính toán riêng.",Rule 3B: tách từ câu ghép dài #12 (2/5)
+15,P0284,P0281,1-1,讒說行，忠情不能自白，乃預營一窟，謂諸侍妾曰：,"Những điều này không thể tự bộc bạch ra được, thế rồi ông dự định đào một cái hang rồi gọi các thị thiếp đến bảo rằng:",Rule 3B: tách từ câu ghép dài #12 (3/5)
+16,P0284,P0281,1-1,吾平生盡忠報國，今為奸邪所陷，義不可辱，,"Ta lúc sống hết lòng vì đất nước, nay bị kẻ gian tà hãm hại, không thể chịu nhục,",Rule 3B: tách từ câu ghép dài #12 (4/5)
+17,P0284,P0281,1-1,自分一死。爾們情願回家者聽，有從我者，其入此窟。,"nên chia tài sản ra ai muốn về cho về, ai theo tôi thì vào hang này.",Rule 3B: tách từ câu ghép dài #12 (5/5)
+18,P0284-P0285,P0281,1-1,諸妾從之。,Các bà thiếp đều theo vào.,Nối qua P284→P285
+19,P0285,P0281,1-1,乃實以土，公自策馬攜童赴君臣州（今屬上下葛社地分）。,"Thực ra là để thổ công tự đánh ngựa, dắt con trẻ đi về châu Quân Thần (nay thuộc địa phận xã Thượng Cát, Hạ Cát).",Kèm giáp chú 2 hàng
+20,P0285,P0281,1-2,江邊立馬祝曰：我若潛心不軌，願死後身隨流水去，漂泊無所；,Đến bên sông dừng ngựa nói: Nếu ta dấu lòng không tuân theo luật pháp thì nguyện sẽ chết. Sau này xác ta sẽ theo dòng nước trôi đi đâu chẳng biết.,1 vế Hán ↔ 2 câu Việt
+21,P0285,P0281,1-1,若一心許國，投江後體魄不離此處。,Nếu một lòng vì nước lao xuống sông thì hồn xác không lìa khỏi nơi này.,OK
+22,P0285,P0281,1-1,乃策馬赴水死焉，一童隨攀鞍。,"Thế rồi dắt ngựa lao xuống nước chết luôn, có một đứa trẻ thì trèo lên yên ngựa.",OK
+23,P0285,P0281,1-1,三日後，果見人馬浮在上葛江分，身不離馬，面色如生。,"Ba ngày sau quả nhiên thấy người và ngựa nổi trên sông thuộc địa phận xã Thượng Cát, người không rời ngựa, sắc mặt như khi còn sống.",OK
+24,P0285,P0281,1-1,鄉人感公忠義，迎襯故鄉，附葬于其先塋之側。,Dân làng cảm động trước tấm lòng trung nghĩa của ông nên đã rước quan tài về cố hương phụ táng ở bên trái mộ của tiên tổ ông.,OK
+25,P0285,P0281,1-1,因奉為本土神，歲辰祈禱稔著靈應。,"Vì vậy nên tôn làm thần bản thổ, năm tháng cầu đảo đều rất linh ứng.",OK
+26,P0285,P0281,1-1,吾邑雲耕傳其事云：歷朝敕額及事跡，屢經兵火不傳。,Ấp Vân Canh ta truyền câu chuyện ấy rằng: Trải các triều vua ban sắc.,Bản dịch lược vế '屢經兵火不傳'
+27,P0286,P0281,1-1,國朝嘉隆初年，奉敕封贈深仁廣惠濟世祐民開國大王。,Triều vua Gia Long năm thứ 1 phụng sắc phong tặng Thâm nhân Quảng huệ Tế thế Hựu dân Khai quốc Đại vương.,Rule 1A: bỏ cụm '尋以別事收銷' không được dịch
+28,P0286,P0281,1-1,今上嗣德拾有壹年，節次登秩百神。,Năm Tự Đức thứ 11 (1858) lần lượt tăng thêm phẩm trật cho bách thần.,OK
+29,P0286,P0281,1-1,欽奉加贈俊良之神。,Kính vâng được tặng thêm là Tuấn Lương chi thần.,OK
+30,P0286,P0281,1-1,相傳本村郭外有土阜名嫗娘者，公諸姬殉死所也。,"Tương truyền ở phía ngoài thôn này có một gò đất gọi là Khu Nương, là nơi các tỳ thiếp gái hầu của ông chết.",OK
+31,P0286,P0281,1-1,有田名外營者，公生辰土宅也。,Có ruộng tên là Ngoại dinh đó là đất thổ trạch khi ông sinh thời.,OK
+32,P0286,P0281,1-1,又有𡑝庵者，土阜可三畝餘，阜中有窩，窩中有突，是公祖塋也。,"Lại có mả am, gò đất đáng hơn ba mẫu, trong gò đất có một cái hang, trong hang có lỗ thủng đó là mồ mả của tổ ông.",Rule 3B: tách riêng câu 1/2 (chứa chữ Nôm 𡑝)
+33,P0286,P0281,1-1,雲耕古鈐所謂旁有水淤，恐遭水刑，疑即此。,"Vân Canh từ xưa ở bên cạnh sở tuần kiểm, có đào một dòng nước thông suốt cho nước thoát, tức là phong tục của làng này.",Rule 3B: tách riêng câu 2/2
+34,P0286-P0287,P0281,1-1,鄉俗遞年五月弍拾壹日，齋盤薦享，謂之忌辰，蓋公赴水日也。,"Hàng năm đến ngày 21 tháng 5 dân làng sắm sửa một mâm cỗ chay đưa đến đền thờ cúng tôn thần, là để đền đáp công lao của ngài.",Nối qua P286→P287
+35,P0287,P0281,1-1,噫！公生逢季世，盡力匡扶。,Ôi! Ông sinh ra ở đời vốn dòng tôn quý đã tận tâm tận sức khuông phù họ Lý.,Rule 1A: bỏ đoạn khảo cứu P287c3–P290c4 không được dịch
+36,P0290,P0281,1-1,邑子雲譚裕齋阮伯惇拜錄。,Vân Đàm Dụ Trai Nguyễn Bá người bản ấp vâng ghi lại.,OK
+37,P0290,P0281,1-1,嗣德拾弍年歲次己未七月既望。,Tháng 7 năm Kỷ Mùi (1859) niên hiệu Tự Đức thứ 12 kính ghi.,OK
+38,P0290,P0281,1-1,承認寔本社神跡，里長阮文璠。,"Thừa nhận thực thần tích của bản xã, Lý trưởng Nguyễn Văn.",OK

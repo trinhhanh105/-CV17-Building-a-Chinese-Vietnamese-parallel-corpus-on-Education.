@@ -1,0 +1,46 @@
+﻿id,code,page,type,viet_raw,han_raw,n_img,corrupt_detail,vn_syllables,han_slots,crop_path,recovered_char,han_final,status
+1,CV17_03,51,INLINE_IMG,4.Nguyễn Thường,阮 [IMG],1,,2,2,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_001_P051.png,瑺,阮瑺,CONFIRMED
+2,CV17_03,51,INLINE_IMG,Nguyễn Tán,阮 [IMG],1,,2,2,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_002_P051.png,儹,阮儹,CONFIRMED
+3,CV17_03,58,INLINE_IMG,1.Nguyễn Nguyên Thành,阮 元 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_003_P058.png,珹,阮元珹,CONFIRMED
+4,CV17_03,62,INLINE_IMG,3. Nguyễn Hữu Điển,阮 有[IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_004_P062.png,琠,阮有琠,CONFIRMED
+5,CV17_03,62,CORRUPT_NOM,4. Phạm Đinh Trác,[ERR:0x29d7] 丁 倬,0,⧗(0x29d7),3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_005_P062.png,范,范丁倬,CONFIRMED
+6,CV17_03,62,INLINE_IMG,Ngụy Khắc Đản,魏 克[IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_006_P062.png,憻,魏克憻,CONFIRMED
+7,CV17_03,64,CORRUPT_NOM,2. Phạm Xuân Trạch,[ERR:0x29d7] 春 澤,0,⧗(0x29d7),3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_007_P064.png,范,范春澤,CONFIRMED
+8,CV17_03,65,INLINE_IMG,2. Nguyễn Hoan,阮 [IMG],1,,2,2,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_008_P065.png,瓘,阮瓘,CONFIRMED
+9,CV17_03,73,INLINE_IMG,2. Dương Thúc Hiệp,楊 叔[IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_009_P073.png,珨,楊叔珨,CONFIRMED
+10,CV17_03,74,CORRUPT_NOM,1. Hoàng Mậu,黃 [ERR:0x29d6],0,⧖(0x29d6),2,2,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_010_P074.png,茂,黃茂,CONFIRMED
+11,CV17_03,76,INLINE_IMG,1. Nguyễn Quý Song,阮 季 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_011_P076.png,憁,阮季憁,CONFIRMED
+12,CV17_03,78,INLINE_IMG,3. Nguyễn Thúc Doanh,阮 叔 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_012_P078.png,巆,阮叔巆,CONFIRMED
+13,CV17_03,80,INLINE_IMG,1.Vương Hữu Phu,王 有 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_013_P080.png,琈,王有琈,CONFIRMED
+14,CV17_03,81,INLINE_IMG,5. Nguyễn Cừ,阮 [IMG],1,,2,2,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_014_P081.png,榘,阮榘,CONFIRMED (sửa chính xác 矢+巨+木 = 榘 U+6998 theo ảnh PDF & Đăng khoa lục 1910)
+15,CV17_03,85,INLINE_IMG,4. Nguyễn Đức Vận,阮 德 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_015_P085.png,韗,阮德韗,CONFIRMED
+16,CV17_03,86,INLINE_IMG,3. Nguyễn Tấn,阮 [IMG],1,,2,2,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_016_P086.png,瑨,阮瑨,CONFIRMED
+17,CV17_03,86,INLINE_IMG,4. Đặng Văn Hướng,鄧 文 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_017_P086.png,珦,鄧文珦,CONFIRMED
+18,CV17_03,92,INLINE_IMG,2. Trần Nguyên Hy,陳 元 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_018_P092.png,憙,陳元憙,CONFIRMED
+19,CV17_03,93,CORRUPT_NOM,Phạm Huy,[ERR:0x29d7] 徽,0,⧗(0x29d7),2,2,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_019_P093.png,范,范徽,CONFIRMED
+20,CV17_03,100,INLINE_IMG,Nguyễn Văn Trình,阮 文[IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_020_P100.png,珵,阮文珵,CONFIRMED
+21,CV17_03,103,INLINE_IMG,Nguyễn Xuân Đản,阮 春 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_021_P103.png,璮,阮春璮,CONFIRMED
+22,CV17_03,107,CORRUPT_NOM,1. Phạm Chân,[ERR:0x29d7] 真,0,⧗(0x29d7),2,2,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_022_P107.png,范,范真,CONFIRMED
+23,CV17_03,108,CORRUPT_NOM,2. Phạm Xuân Quế,[ERR:0x29d7] 春 桂,0,⧗(0x29d7),3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_023_P108.png,范,范春桂,CONFIRMED
+24,CV17_03,110,INLINE_IMG,1. Nguyễn Đăng Hành,阮 登 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_024_P110.png,洐,阮登洐,CONFIRMED
+25,CV17_03,111,INLINE_IMG,3. Vũ Xuân Xán,武 春 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_025_P111.png,澯,武春澯,CONFIRMED
+26,CV17_03,112,CORRUPT_NOM,2. Phạm Nhật Tân,[ERR:0x29d7] 日 新,0,⧗(0x29d7),3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_026_P112.png,范,范日新,CONFIRMED
+27,CV17_03,116,CORRUPT_NOM,Phạm Duy Đôn,[ERR:0x29d7] 惟 敦,0,⧗(0x29d7),3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_027_P116.png,范,范惟敦,CONFIRMED
+28,CV17_03,120,CORRUPT_NOM,2. Nguyễn Duy Tích,阮 維 [ERR:0x60c],0,،(0x60c),3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_028_P120.png,勣,阮維勣,CONFIRMED
+29,CV17_03,121,INLINE_IMG,1. Nguyễn Duy Phiên,阮 惟 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_029_P121.png,勫,阮惟勫,CONFIRMED
+30,CV17_03,127,INLINE_IMG,3. Nguyễn Thúc Doanh,阮 叔[IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_030_P127.png,巆,阮叔巆,CONFIRMED
+31,CV17_03,132,INLINE_IMG,1. Nguyễn Duy Phiên,阮 惟[IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_031_P132.png,勫,阮惟勫,CONFIRMED
+32,CV17_03,135,CORRUPT_NOM,4. Phạm Đình Trọng,[ERR:0x29d7] 廷 仲,0,⧗(0x29d7),3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_032_P135.png,范,范廷仲,CONFIRMED
+33,CV17_03,138,INLINE_IMG,5. Hồ Sĩ Lâm,胡 士 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_033_P138.png,麻,胡士麻,CONFIRMED (giữ tự dạng khắc gỗ 麻)
+34,CV17_03,139,INLINE_IMG,6. Lê Sĩ Thường,黎 士 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_034_P139.png,常,黎士常,CONFIRMED (chuẩn hóa từ 𲑋 Ext-J sang 常)
+35,CV17_03,139,CORRUPT_NOM,8. Bùi Văn Tán,裴 文 [ERR:0x308e],0,ゎ(0x308e),3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_035_P139.png,讚,裴文讚,CONFIRMED
+36,CV17_03,141,CORRUPT_NOM,1. Phan Văn Bưu,潘 文 [ERR:0xf1b],0,༛(0xf1b),3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_036_P141.png,彪,潘文彪,CONFIRMED
+37,CV17_03,142,INLINE_IMG,2. Nguyễn Thế Tịnh,阮 世 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_037_P142.png,傡,阮世傡,CONFIRMED (giữ 傡 U+50A1)
+38,CV17_03,142,CORRUPT_NOM,3. Phan Cử,潘 [ERR:0x290d],0,⤍(0x290d),2,2,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_038_P142.png,舉,潘舉,CONFIRMED
+39,CV17_03,143,INLINE_IMG,9. Nguyễn Trọng Dung,阮 仲 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_039_P143.png,瑢,阮仲瑢,CONFIRMED
+40,CV17_03,146,INLINE_IMG,7. Nguyễn Hoàng Tương,阮 黃 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_040_P146.png,鏘,阮黃鏘,CONFIRMED
+41,CV17_03,147,CORRUPT_NOM,11. Phạm Tư,[ERR:0x29d7] [ERR:0xc26],0,⧗(0x29d7); ద(0xc26),2,2,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_041_P147.png,范; 孜,范孜,CONFIRMED
+42,CV17_03,149,CORRUPT_NOM,20. Phạm Khắc Tuy,[ERR:0x29d7] 克 綏,0,⧗(0x29d7),3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_042_P149.png,范,范克綏,CONFIRMED
+43,CV17_03,150,INLINE_IMG,22. Vũ Văn Dự,武 文 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_043_P150.png,璵,武文璵,CONFIRMED
+44,CV17_03,151,INLINE_IMG,4. Nguyễn Huy Tuấn,阮 輝 [IMG],1,,3,3,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_044_P151.png,晙,阮輝晙,CONFIRMED
+45,CV17_03,153,INLINE_IMG,14. Nguyễn Thường,阮 [IMG],1,,2,2,CV17_03_KhoaBangNgheAnHaTinhQuangBinh_0001-0154\02_ocr_tho\crops\CV17_03_anom_045_P153.png,瑺,阮瑺,CONFIRMED

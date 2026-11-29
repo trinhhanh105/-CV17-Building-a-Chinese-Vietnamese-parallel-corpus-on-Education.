@@ -1,0 +1,589 @@
+﻿pair_id,page,entry_type,viet_raw,han_raw,han_clean,viet_clean,han_len,viet_syllables,len_match,source_note
+1,56,MAIN,Lê Văn Chân,黎 文 真,黎文真,Lê Văn Chân,3,3,True,OK
+2,56,MAIN,Lê Thúc Đôn,黎 叔 惇,黎叔惇,Lê Thúc Đôn,3,3,True,OK
+3,57,MAIN,Trần Văn Chánh,陳 文 正,陳文正,Trần Văn Chánh,3,3,True,OK
+4,57,MAIN,1. Võ Văn Hiệu,武 文[IMG],武文斆,Võ Văn Hiệu,3,3,True,ANOM#01:INLINE_IMG:CONFIRMED
+5,58,MAIN,2.Huỳnh Văn Học,黃 文 學,黃文學,Huỳnh Văn Học,3,3,True,OK
+6,58,MAIN,Ngô Tòng Nho,吳 從 儒,吳從儒,Ngô Tòng Nho,3,3,True,OK
+7,58,MAIN,Đào Phan Duân,陶 潘 筠,陶潘筠,Đào Phan Duân,3,3,True,OK
+8,62,MAIN,Nguyễn Ngọc Huỳnh,阮 玉 璜,阮玉璜,Nguyễn Ngọc Huỳnh,3,3,True,OK
+9,66,MAIN,1. Lê Thiện Trị,黎 善 治,黎善治,Lê Thiện Trị,3,3,True,OK
+10,66,MAIN,2. Nguyễn Tường Vĩnh,阮 祥 永,阮祥永,Nguyễn Tường Vĩnh,3,3,True,OK
+11,66,MAIN,3. Nguyễn Văn Dục,阮 文 昱,阮文昱,Nguyễn Văn Dục,3,3,True,OK
+12,67,MAIN,Nguyễn Bá Tuệ,阮 伯 穗,阮伯穗,Nguyễn Bá Tuệ,3,3,True,OK
+13,67,MAIN,Nguyễn Tường Phổ,阮 祥 溥,阮祥溥,Nguyễn Tường Phổ,3,3,True,OK
+14,68,MAIN,Phạm Phú Thứ,范 富 恕,范富恕,Phạm Phú Thứ,3,3,True,OK
+15,68,ALT_NAME,(Phụng mệnh đổi thành Phạm Phú Thứ),范 富 庶,范富庶,Phạm Phú Thứ,3,3,True,OK
+16,69,MAIN,1. Nguyễn Duy Tự,阮 維 敘,阮維敘,Nguyễn Duy Tự,3,3,True,OK
+17,69,MAIN,2. Lê Vĩnh Khanh,黎 永 卿,黎永卿,Lê Vĩnh Khanh,3,3,True,OK
+18,70,MAIN,3. Hồ Hằng Tánh,胡 恒 性,胡恒性,Hồ Hằng Tánh,3,3,True,OK
+19,70,MAIN,Đỗ Thúc Tĩnh,杜 叔 靜,杜叔靜,Đỗ Thúc Tĩnh,3,3,True,OK
+20,70,ALT_NAME,(Tên cũ là Đỗ Như Chương ),杜 如 璋,杜如璋,Đỗ Như Chương,3,3,True,OK
+21,71,MAIN,1. Phạm Văn Khuê,范 文 奎,范文奎,Phạm Văn Khuê,3,3,True,OK
+22,71,MAIN,2. Võ Đăng Xuân,武 登 春,武登春,Võ Đăng Xuân,3,3,True,OK
+23,71,ALT_NAME,(Sau đổi thành Võ Tấn Tiếu ),武 進 誚,武進誚,Võ Tấn Tiếu,3,3,True,OK
+24,71,MAIN,Phạm Thanh Nhã,范 清 雅,范清雅,Phạm Thanh Nhã,3,3,True,OK
+25,72,MAIN,Hoàng Kim Tích,黃 金 錫,黃金錫,Hoàng Kim Tích,3,3,True,OK
+26,72,ALT_NAME,(Sau đổi thành Hoàng Diệu ),黃 耀,黃耀,Hoàng Diệu,2,2,True,OK
+27,73,MAIN,1. Nguyễn Thuật,阮 述,阮述,Nguyễn Thuật,2,2,True,OK
+28,73,MAIN,2. Nguyễn Đình Tựu,阮 廷 就,阮廷就,Nguyễn Đình Tựu,3,3,True,OK
+29,74,MAIN,1. Phạm Như Xương,范 如 昌,范如昌,Phạm Như Xương,3,3,True,OK
+30,74,MAIN,2. Trần Văn Dự,陳 文 [IMG],陳文璵,Trần Văn Dự,3,3,True,ANOM#02:INLINE_IMG:CONFIRMED
+31,75,MAIN,Nguyễn Duy Hiệu,阮 惟 [IMG],阮惟斆,Nguyễn Duy Hiệu,3,3,True,ANOM#03:INLINE_IMG:CONFIRMED
+32,75,MAIN,Phạm Hữu Dụng,范 有 用,范有用,Phạm Hữu Dụng,3,3,True,OK
+33,76,MAIN,1. Nguyễn Thích,阮 適,阮適,Nguyễn Thích,2,2,True,OK
+34,76,MAIN,2. Nguyễn Phụ,阮 輔,阮輔,Nguyễn Phụ,2,2,True,OK
+35,76,ALT_NAME,(Tên cũ là Nguyễn Hy Kỹ ),阮 希 伎,阮希伎,Nguyễn Hy Kỹ,3,3,True,OK
+36,77,MAIN,Nguyễn Khải,阮 啟,阮啟,Nguyễn Khải,2,2,True,OK
+37,77,MAIN,Phan Trân,潘 珍,潘珍,Phan Trân,2,2,True,OK
+38,77,MAIN,1. Phạm Liệu,范 燎,范燎,Phạm Liệu,2,2,True,OK
+39,78,MAIN,2. Phan Quang,潘 光,潘光,Phan Quang,2,2,True,OK
+40,78,MAIN,3. Phạm Tuấn,范 畯,范畯,Phạm Tuấn,2,2,True,OK
+41,78,MAIN,4. Ngô Truân,吳 諄,吳諄,Ngô Truân,2,2,True,OK
+42,79,MAIN,5. Dương Hiển Tiến,楊 顯 薦,楊顯薦,Dương Hiển Tiến,3,3,True,OK
+43,79,MAIN,Võ Hành,武 衡,武衡,Võ Hành,2,2,True,OK
+44,80,MAIN,1. Phạm Đình Long,范 廷 龍,范廷龍,Phạm Đình Long,3,3,True,OK
+45,80,MAIN,2. Nguyễn Hà Hoành,阮 何 宏,阮何宏,Nguyễn Hà Hoành,3,3,True,OK
+46,84,MAIN,Nguyễn Bá Nghi,阮 伯 儀,阮伯儀,Nguyễn Bá Nghi,3,3,True,OK
+47,84,MAIN,1. Trương Đăng Trinh,張 登 楨,張登楨,Trương Đăng Trinh,3,3,True,OK
+48,85,MAIN,2. Đỗ Đăng Đệ,杜 登 第,杜登第,Đỗ Đăng Đệ,3,3,True,OK
+49,85,MAIN,Võ Duy Thành,武 維 城,武維城,Võ Duy Thành,3,3,True,OK
+50,85,MAIN,Lê Văn Vịnh,黎 文 詠,黎文詠,Lê Văn Vịnh,3,3,True,OK
+51,86,MAIN,Kiều Lâm,喬 林,喬林,Kiều Lâm,2,2,True,OK
+52,86,ALT_NAME,(Tên cũ là Kiều Tòng ),喬 松,喬松,Kiều Tòng,2,2,True,OK
+53,86,MAIN,Phạm Văn Hành,范 文 衡,范文衡,Phạm Văn Hành,3,3,True,OK
+54,87,MAIN,Tạ Tương,謝[IMG],謝瓖,Tạ Tương,2,2,True,ANOM#04:INLINE_IMG:CONFIRMED
+55,87,MAIN,Đỗ Quân,杜 筠,杜筠,Đỗ Quân,2,2,True,OK
+56,88,MAIN,Lê Ngải,黎 艾,黎艾,Lê Ngải,2,2,True,OK
+57,92,MAIN,1. Nguyễn Đức Hoan,阮 德[IMG],阮德懽,Nguyễn Đức Hoan,3,3,True,ANOM#05:INLINE_IMG:CONFIRMED
+58,92,MAIN,2. Nguyễn Thế Trị,阮 世 治,阮世治,Nguyễn Thế Trị,3,3,True,OK
+59,92,MAIN,Nguyễn Xuân Bảng,阮 春 榜,阮春榜,Nguyễn Xuân Bảng,3,3,True,OK
+60,93,MAIN,1. Lê Đức,黎 德,黎德,Lê Đức,2,2,True,OK
+61,93,MAIN,2. Nguyễn Xuân Thọ,阮 春 壽,阮春壽,Nguyễn Xuân Thọ,3,3,True,OK
+62,94,MAIN,Nguyễn Phiên,阮 藩,阮藩,Nguyễn Phiên,2,2,True,OK
+63,94,MAIN,Nguyễn Văn Chương,阮 文 章,阮文章,Nguyễn Văn Chương,3,3,True,OK
+64,94,ALT_NAME,(Sau đổi thành Nguyễn Lập ),阮 立,阮立,Nguyễn Lập,2,2,True,OK
+65,95,MAIN,1. Nguyễn Văn Hiển,阮 文 顯,阮文顯,Nguyễn Văn Hiển,3,3,True,OK
+66,95,MAIN,2. Nguyễn Đức Tư,阮 德 滋,阮德滋,Nguyễn Đức Tư,3,3,True,OK
+67,96,MAIN,1. Lê Đình Dao,黎 廷 瑤,黎廷瑤,Lê Đình Dao,3,3,True,OK
+68,96,MAIN,2. Lê Đức Dĩnh,黎 德 穎,黎德穎,Lê Đức Dĩnh,3,3,True,OK
+69,96,MAIN,3. Võ Tử Văn,武 子 文,武子文,Võ Tử Văn,3,3,True,OK
+70,96,ALT_NAME,(Tên cũ là Võ Văn Thọ ),武 文 壽,武文壽,Võ Văn Thọ,3,3,True,OK
+71,97,MAIN,1. Lê Khánh Thiện,黎 慶 善,黎慶善,Lê Khánh Thiện,3,3,True,OK
+72,97,MAIN,2. Lâm Chuẩn,林 準,林準,Lâm Chuẩn,2,2,True,OK
+73,97,ALT_NAME,(Sau đổi thành Lâm Hoành ),林 宏,林宏,Lâm Hoành,2,2,True,OK
+74,97,MAIN,Trần Viết Thọ,陳 曰 壽,陳曰壽,Trần Viết Thọ,3,3,True,OK
+75,98,MAIN,1. Lê Thụy,黎 瑞,黎瑞,Lê Thụy,2,2,True,OK
+76,98,MAIN,2. Lê Đăng Trinh,黎 登 貞,黎登貞,Lê Đăng Trinh,3,3,True,OK
+77,98,ALT_NAME,(Tên cũ là Lê Đăng Lĩnh ),黎 登 嶺,黎登嶺,Lê Đăng Lĩnh,3,3,True,OK
+78,99,MAIN,Trần Phát,陳 發,陳發,Trần Phát,2,2,True,OK
+79,99,MAIN,Hoàng Bính,黃 柄,黃柄,Hoàng Bính,2,2,True,OK
+80,99,ALT_NAME,(Tên cũ là Hoàng Hữu Tiếp ),黃 有 楫,黃有楫,Hoàng Hữu Tiếp,3,3,True,OK
+81,100,MAIN,1. Lê Phát,黎 發,黎發,Lê Phát,2,2,True,OK
+82,101,MAIN,2. Hoàng Khoản,黃 梡,黃梡,Hoàng Khoản,2,2,True,OK
+83,101,MAIN,Nguyễn Tự Như,阮 自 如,阮自如,Nguyễn Tự Như,3,3,True,OK
+84,102,MAIN,Nguyễn Hàm,阮[IMG],阮諴,Nguyễn Hàm,2,2,True,ANOM#06:INLINE_IMG:CONFIRMED
+85,102,MAIN,Lê Nguyên Lượng,黎 元 亮,黎元亮,Lê Nguyên Lượng,3,3,True,OK
+86,106,MAIN,Trần Ngọc Dao,陳 玉 瑤,陳玉瑤,Trần Ngọc Dao,3,3,True,OK
+87,106,MAIN,Hoàng Văn Thu,黃 文 收,黃文收,Hoàng Văn Thu,3,3,True,OK
+88,106,MAIN,1.Trần Thời Mẫn,陳 時 敏,陳時敏,Trần Thời Mẫn,3,3,True,OK
+89,106,ALT_NAME,(Sau đổi thành Trần Tiễn Thành ),陳 踐 誠,陳踐誠,Trần Tiễn Thành,3,3,True,OK
+90,107,MAIN,2.Hoàng Trọng Tự,黃 仲[IMG],黃仲嗣,Hoàng Trọng Tự,3,3,True,ANOM#07:INLINE_IMG:CONFIRMED
+91,107,MAIN,1. Phan Hữu Từ,潘 有 慈,潘有慈,Phan Hữu Từ,3,3,True,OK
+92,108,MAIN,2.Nguyễn Văn Duy,阮 文 惟,阮文惟,Nguyễn Văn Duy,3,3,True,OK
+93,108,MAIN,3.Dương Phúc Vịnh,楊 福 詠,楊福詠,Dương Phúc Vịnh,3,3,True,OK
+94,108,ALT_NAME,(Sau đổi thành Dương Vịnh ),楊 詠,楊詠,Dương Vịnh,2,2,True,OK
+95,109,MAIN,Nguyễn Thanh Uy,阮 青 威,阮青威,Nguyễn Thanh Uy,3,3,True,OK
+96,109,ALT_NAME,(Sau đổi thành Nguyễn Uy ),阮 威,阮威,Nguyễn Uy,2,2,True,OK
+97,109,MAIN,1. Hoàng Công Thịnh,黃 公 盛,黃公盛,Hoàng Công Thịnh,3,3,True,OK
+98,109,MAIN,2. Trần Hữu Thụy,陳 有 瑞,陳有瑞,Trần Hữu Thụy,3,3,True,OK
+99,110,MAIN,3.Lê Văn Phổ,黎 文 譜,黎文譜,Lê Văn Phổ,3,3,True,OK
+100,110,MAIN,4.Lê Thiều,黎 迢,黎迢,Lê Thiều,2,2,True,OK
+101,110,MAIN,5.Phạm Văn Tường,范 文 祥,范文祥,Phạm Văn Tường,3,3,True,OK
+102,110,ALT_NAME,(Sau đổi thành Phạm Ý ),范 懿,范懿,Phạm Ý,2,2,True,OK
+103,111,MAIN,6. Trần Công Soạn,陳 公 譔,陳公譔,Trần Công Soạn,3,3,True,OK
+104,111,MAIN,Hoàng Trọng Nguyên,黃 仲 元,黃仲元,Hoàng Trọng Nguyên,3,3,True,OK
+105,111,ALT_NAME,(Sau đổi thành Hoàng Thiện Trường ),黃 善 長,黃善長,Hoàng Thiện Trường,3,3,True,OK
+106,112,MAIN,1. Lê Bá Thận,黎 伯 慎,黎伯慎,Lê Bá Thận,3,3,True,OK
+107,112,ALT_NAME,(Tên cũ là Lê Tân Hồng ),黎 賓 鴻,黎賓鴻,Lê Tân Hồng,3,3,True,OK
+108,112,MAIN,2. Đoàn Văn Bình,段 文 評,段文評,Đoàn Văn Bình,3,3,True,OK
+109,113,MAIN,1. Thân Trọng Tiết,申 仲 [IMG],申仲㦢,Thân Trọng Tiết,3,3,True,ANOM#08:INLINE_IMG:CONFIRMED
+110,113,MAIN,2. Nguyễn Thế Trâm,阮 世 簪,阮世簪,Nguyễn Thế Trâm,3,3,True,OK
+111,113,ALT_NAME,(Sau đổi thành Nguyễn Lâm ),阮 [IMG],阮箖,Nguyễn Lâm,2,2,True,ANOM#09:INLINE_IMG:CONFIRMED (sửa mã đúng 竹+林 = 箖 U+7B96)
+112,113,MAIN,3. Nguyễn Trung Thành,阮 忠 誠,阮忠誠,Nguyễn Trung Thành,3,3,True,OK
+113,114,MAIN,4. Nguyễn Đình Tuân,阮 廷 詢,阮廷詢,Nguyễn Đình Tuân,3,3,True,OK
+114,114,MAIN,Trần Ký,陳 驥,陳驥,Trần Ký,2,2,True,OK
+115,114,MAIN,1. Phan Đình Bình,潘 廷 評,潘廷評,Phan Đình Bình,3,3,True,OK
+116,115,MAIN,2. Trần Thế Mỹ,陳 世 美,陳世美,Trần Thế Mỹ,3,3,True,OK
+117,115,MAIN,Trần Văn Hoán,陳 文 煥,陳文煥,Trần Văn Hoán,3,3,True,OK
+118,116,MAIN,Hoàng Dụng Tân,黃 用 賓,黃用賓,Hoàng Dụng Tân,3,3,True,OK
+119,116,MAIN,1. Hoàng Văn Đoài,黃 文 兑,黃文兑,Hoàng Văn Đoài,3,3,True,OK
+120,117,MAIN,2. Đặng Huy Xán,鄧 輝 燦,鄧輝燦,Đặng Huy Xán,3,3,True,OK
+121,117,MAIN,Nguyễn Đức,阮 德,阮德,Nguyễn Đức,2,2,True,OK
+122,118,MAIN,1. Hoàng Hữu Thường,黃 有 常,黃有常,Hoàng Hữu Thường,3,3,True,OK
+123,118,MAIN,2. Cao Đăng Đệ,高 登 第,高登第,Cao Đăng Đệ,3,3,True,OK
+124,118,MAIN,3. Tạ Thúc Dĩnh,謝 叔 穎,謝叔穎,Tạ Thúc Dĩnh,3,3,True,OK
+125,119,MAIN,Trần Hữu Khác,陳 有 恪,陳有恪,Trần Hữu Khác,3,3,True,OK
+126,119,MAIN,Tôn Thất Thiệm,尊 室[IMG],尊室煔,Tôn Thất Thiệm,3,3,True,ANOM#10:INLINE_IMG:CONFIRMED (khớp từng nét 炎+舌 = 煔 U+7154)
+127,120,MAIN,Nguyễn Văn Trung,阮 文 中,阮文中,Nguyễn Văn Trung,3,3,True,OK
+128,120,MAIN,1. Trần Đạo Tiềm,陳 道 潛,陳道潛,Trần Đạo Tiềm,3,3,True,OK
+129,121,MAIN,2. Đặng Như Vọng,鄧 如 望,鄧如望,Đặng Như Vọng,3,3,True,OK
+130,121,MAIN,3. Tôn Thất Lãnh,尊 室 冷,尊室冷,Tôn Thất Lãnh,3,3,True,OK
+131,122,MAIN,4. Nguyễn Văn Mại,阮 文 邁,阮文邁,Nguyễn Văn Mại,3,3,True,OK
+132,122,MAIN,5. Phạm Hữu Tĩnh,范 有 靖,范有靖,Phạm Hữu Tĩnh,3,3,True,OK
+133,122,MAIN,6. Vũ Sĩ,武 士,武士,Vũ Sĩ,2,2,True,OK
+134,123,MAIN,1. Trần Dĩnh Sĩ,陳 穎 士,陳穎士,Trần Dĩnh Sĩ,3,3,True,OK
+135,123,MAIN,2. Hoàng Đình Huyên,黃 廷 烜,黃廷烜,Hoàng Đình Huyên,3,3,True,OK
+136,123,MAIN,1. Nguyễn Văn Đàm,阮 文 談,阮文談,Nguyễn Văn Đàm,3,3,True,OK
+137,124,MAIN,2. Trần Đình Bách,陳 廷栢,陳廷栢,Trần Đình Bách,3,3,True,OK
+138,124,MAIN,Nguyễn Viết Thông,阮 曰 蔥,阮曰蔥,Nguyễn Viết Thông,3,3,True,OK
+139,125,MAIN,Lê Hoàn,黎 完,黎完,Lê Hoàn,2,2,True,OK
+140,125,MAIN,1. Tôn Thất Chử,尊 室 渚,尊室渚,Tôn Thất Chử,3,3,True,OK
+141,126,MAIN,2. Nguyễn Văn Thông,阮 文 通,阮文通,Nguyễn Văn Thông,3,3,True,OK
+142,126,ALT_NAME,(Sau đổi thành Nguyễn Thúc Hội ),阮 叔 會,阮叔會,Nguyễn Thúc Hội,3,3,True,OK
+143,126,MAIN,3. Lê Hy Đỗ,黎 希 杜,黎希杜,Lê Hy Đỗ,3,3,True,OK
+144,126,MAIN,1.Vũ Nhị Cát,武 二 吉,武二吉,Vũ Nhị Cát,3,3,True,OK
+145,127,MAIN,2. Phạm Hữu Văn,范 友 文,范友文,Phạm Hữu Văn,3,3,True,OK
+146,127,MAIN,Lê Tiến Phùng,黎 進 逢,黎進逢,Lê Tiến Phùng,3,3,True,OK
+147,128,MAIN,1. Bùi Hữu Hưu,裴 有 庥,裴有庥,Bùi Hữu Hưu,3,3,True,OK
+148,128,MAIN,2. Bùi Hữu Thứ,裴 有 庶,裴有庶,Bùi Hữu Thứ,3,3,True,OK
+149,128,MAIN,3. Chu Văn Quyền,朱 文 權,朱文權,Chu Văn Quyền,3,3,True,OK
+150,129,MAIN,4. Hoàng Yên,黃 燕,黃燕,Hoàng Yên,2,2,True,OK
+151,134,MAIN,Lê Hoàn,黎 完,黎完,Lê Hoàn,2,2,True,OK
+152,142,MAIN,Đinh Văn Minh,丁 文 銘,丁文銘,Đinh Văn Minh,3,3,True,OK
+153,142,MAIN,Phan Hiển Đạo,潘 顯 道,潘顯道,Phan Hiển Đạo,3,3,True,OK
+154,146,MAIN,Nguyễn Chánh,阮 政,阮政,Nguyễn Chánh,2,2,True,OK
+155,146,MAIN,Nguyễn Trọng Tĩnh,阮 仲 靜,阮仲靜,Nguyễn Trọng Tĩnh,3,3,True,OK
+156,150,MAIN,Phan Thanh Giản,潘 清 簡,潘清簡,Phan Thanh Giản,3,3,True,OK
+157,158,MAIN,1. Cao Văn Tuấn,高 文 俊,高文俊,Cao Văn Tuấn,3,3,True,OK
+158,158,MAIN,2. Phan Văn Điển,潘 文 典,潘文典,Phan Văn Điển,3,3,True,OK
+159,158,MAIN,3. Lê Văn Chất,黎 文 質,黎文質,Lê Văn Chất,3,3,True,OK
+160,158,MAIN,4. Chu Văn Chất,朱 文 郅,朱文郅,Chu Văn Chất,3,3,True,OK
+161,158,MAIN,5. Lê Trung Lượng,黎 中 亮,黎中亮,Lê Trung Lượng,3,3,True,OK
+162,159,MAIN,6. Trần Văn Điển,陳 文[IMG],陳文𥮏,Trần Văn Điển,3,3,True,ANOM#11:INLINE_IMG:CONFIRMED
+163,159,MAIN,7. Nguyễn Tư Nghiêm,阮 思 嚴,阮思嚴,Nguyễn Tư Nghiêm,3,3,True,OK
+164,159,MAIN,8. Nguyễn Thúc Ôn,阮 叔 [IMG],阮叔瑥,Nguyễn Thúc Ôn,3,3,True,ANOM#12:INLINE_IMG:CONFIRMED
+165,159,MAIN,9. Trần Khắc Thận,陳 克 慎,陳克慎,Trần Khắc Thận,3,3,True,OK
+166,159,MAIN,10. Phan Văn Thành,潘 文 成,潘文成,Phan Văn Thành,3,3,True,OK
+167,160,MAIN,11. Vũ Văn Lâm,武 文 琳,武文琳,Vũ Văn Lâm,3,3,True,OK
+168,160,MAIN,12. Nguyễn Văn Nhu,阮 文 儒,阮文儒,Nguyễn Văn Nhu,3,3,True,OK
+169,160,MAIN,13. Trần Hữu Độ,陳 有 度,陳有度,Trần Hữu Độ,3,3,True,OK
+170,160,MAIN,1. Nguyễn Đăng Tuyển,阮 登 選,阮登選,Nguyễn Đăng Tuyển,3,3,True,OK
+171,160,MAIN,2. Kiều Tòng,喬 松,喬松,Kiều Tòng,2,2,True,OK
+172,160,ALT_NAME,(Sau đổi thành Kiều Lâm ),喬 林,喬林,Kiều Lâm,2,2,True,OK
+173,161,MAIN,3. Nguyễn Hữu Tạo,阮 有 造,阮有造,Nguyễn Hữu Tạo,3,3,True,OK
+174,161,MAIN,4. Lê Quan Quang,黎 觀 光,黎觀光,Lê Quan Quang,3,3,True,OK
+175,161,MAIN,5. Trần Đăng Tự,陳 登 緒,陳登緒,Trần Đăng Tự,3,3,True,OK
+176,161,MAIN,6. Đỗ Tấn Bằng,杜 進 朋,杜進朋,Đỗ Tấn Bằng,3,3,True,OK
+177,162,MAIN,7. Đặng Văn Đạt,鄧 文 達,鄧文達,Đặng Văn Đạt,3,3,True,OK
+178,162,MAIN,8. Nguyễn Công Luận,阮 公 論,阮公論,Nguyễn Công Luận,3,3,True,OK
+179,162,MAIN,9. Đoàn Văn Diệu,段 文 耀,段文耀,Đoàn Văn Diệu,3,3,True,OK
+180,162,MAIN,10. Võ Văn Tịnh,武 文 靖,武文靖,Võ Văn Tịnh,3,3,True,OK
+181,162,ALT_NAME,(Sau đổi thành Võ Văn Thanh ),武 文 清,武文清,Võ Văn Thanh,3,3,True,OK
+182,162,MAIN,11. Đỗ Trứ,杜 著,杜著,Đỗ Trứ,2,2,True,OK
+183,162,MAIN,12. Nguyễn Phạm Khánh,阮 范 慶,阮范慶,Nguyễn Phạm Khánh,3,3,True,OK
+184,163,MAIN,13. Đặng Thừa Tích,鄧 承 績,鄧承績,Đặng Thừa Tích,3,3,True,OK
+185,163,MAIN,1. Nguyễn Duy Lộc,阮 惟 祿,阮惟祿,Nguyễn Duy Lộc,3,3,True,OK
+186,163,MAIN,2. Phạm Thúc,范 [IMG],范琡,Phạm Thúc,2,2,True,ANOM#13:INLINE_IMG:CONFIRMED
+187,163,MAIN,3. Nguyễn Trọng Biện,阮 仲 忭,阮仲忭,Nguyễn Trọng Biện,3,3,True,OK
+188,163,ALT_NAME,(Sau đổi thành Nguyễn Hiệp ),阮 叶,阮叶,Nguyễn Hiệp,2,2,True,OK
+189,164,MAIN,4. Nguyễn Thành Chiêu,阮 成 招,阮成招,Nguyễn Thành Chiêu,3,3,True,OK
+190,164,MAIN,5. Dương Thế Trung,楊 世 忠,楊世忠,Dương Thế Trung,3,3,True,OK
+191,164,MAIN,6. Nguyễn Đức Thăng,阮 德 升,阮德升,Nguyễn Đức Thăng,3,3,True,OK
+192,164,MAIN,7. Cù Đăng Tấn,瞿 登 進,瞿登進,Cù Đăng Tấn,3,3,True,OK
+193,164,MAIN,8. Phạm Đăng Dương,范 登 揚,范登揚,Phạm Đăng Dương,3,3,True,OK
+194,164,MAIN,9. Văn Thế Uyển,文 世 琬,文世琬,Văn Thế Uyển,3,3,True,OK
+195,165,MAIN,10. Lê Bá Ngọc,黎 伯 玉,黎伯玉,Lê Bá Ngọc,3,3,True,OK
+196,165,MAIN,11. Phan Đình Ngạn,潘 廷 彦,潘廷彦,Phan Đình Ngạn,3,3,True,OK
+197,165,MAIN,12. Đặng Văn Giai,鄧 文 堦,鄧文堦,Đặng Văn Giai,3,3,True,OK
+198,165,MAIN,13. Nguyễn Văn Đức,阮 文 德,阮文德,Nguyễn Văn Đức,3,3,True,OK
+199,166,MAIN,1. Nguyễn Luật,阮 律,阮律,Nguyễn Luật,2,2,True,OK
+200,166,MAIN,2. Nguyễn Duy Cung,阮 惟 供,阮惟供,Nguyễn Duy Cung,3,3,True,OK
+201,166,MAIN,3. Võ Đình Phương,武 廷 芳,武廷芳,Võ Đình Phương,3,3,True,OK
+202,166,MAIN,4. Nguyễn Tấn Phó,阮 進 傅,阮進傅,Nguyễn Tấn Phó,3,3,True,OK
+203,166,MAIN,5. Cù Đăng Dao,瞿 登 遙,瞿登遙,Cù Đăng Dao,3,3,True,OK
+204,167,MAIN,6. Đặng Văn Tuân,鄧 文遵,鄧文遵,Đặng Văn Tuân,3,3,True,OK
+205,167,MAIN,7. Nguyễn Tuấn,阮 俊,阮俊,Nguyễn Tuấn,2,2,True,OK
+206,167,MAIN,8. Lê Trọng Khanh,黎 仲 卿,黎仲卿,Lê Trọng Khanh,3,3,True,OK
+207,167,MAIN,9. Trịnh Văn Thái,鄭 文 彩,鄭文彩,Trịnh Văn Thái,3,3,True,OK
+208,167,MAIN,10. Lê Địch Cát,黎 迪 吉,黎迪吉,Lê Địch Cát,3,3,True,OK
+209,167,MAIN,11. Nguyễn Hữu Luân,阮 有 倫,阮有倫,Nguyễn Hữu Luân,3,3,True,OK
+210,168,MAIN,12. Phạm Hữu Tạo,范 有 造,范有造,Phạm Hữu Tạo,3,3,True,OK
+211,168,MAIN,13. Trần Quang Khiêm,陳 光 謙,陳光謙,Trần Quang Khiêm,3,3,True,OK
+212,168,MAIN,14. Nguyễn Hữu Mưu,阮 有 謀,阮有謀,Nguyễn Hữu Mưu,3,3,True,OK
+213,168,ALT_NAME,(Sau đổi thành Nguyễn Hữu Thảng ),阮 有 [IMG],阮有𧩡,Nguyễn Hữu Thảng,3,3,True,ANOM#14:INLINE_IMG:CONFIRMED
+214,168,MAIN,15. Huỳnh Lý,黃 理,黃理,Huỳnh Lý,2,2,True,OK
+215,168,MAIN,1. Trương Đăng Tuyển,張 登 選,張登選,Trương Đăng Tuyển,3,3,True,OK
+216,169,MAIN,2. Phạm Viết Duy,范 曰 維,范曰維,Phạm Viết Duy,3,3,True,OK
+217,169,MAIN,3. Mai Đình Nghị,枚 廷 誼,枚廷誼,Mai Đình Nghị,3,3,True,OK
+218,169,MAIN,4. Nguyễn Kỳ,阮 琦,阮琦,Nguyễn Kỳ,2,2,True,OK
+219,169,MAIN,5. Nguyễn Toản,阮 瓚,阮瓚,Nguyễn Toản,2,2,True,OK
+220,169,MAIN,6. Lê Văn Tập,黎 文習,黎文習,Lê Văn Tập,3,3,True,OK
+221,169,MAIN,7. Dương Đình Thụ,楊 廷 樹,楊廷樹,Dương Đình Thụ,3,3,True,OK
+222,169,MAIN,8. Nguyễn Đăng Ngoạn,阮 登 玩,阮登玩,Nguyễn Đăng Ngoạn,3,3,True,OK
+223,170,MAIN,9. Lê Uyển,黎 琬,黎琬,Lê Uyển,2,2,True,OK
+224,170,MAIN,10. Huỳnh Toản,黃 瓚,黃瓚,Huỳnh Toản,2,2,True,OK
+225,170,MAIN,11. Lê Hữu Khải,黎 有 啟,黎有啟,Lê Hữu Khải,3,3,True,OK
+226,170,MAIN,12. Lê Văn Mỹ,黎 文 美,黎文美,Lê Văn Mỹ,3,3,True,OK
+227,170,MAIN,13. Nguyễn Đăng Dinh,阮 登 瀛,阮登瀛,Nguyễn Đăng Dinh,3,3,True,OK
+228,171,MAIN,14. Nguyễn Văn Tụy,阮 文 萃,阮文萃,Nguyễn Văn Tụy,3,3,True,OK
+229,171,MAIN,15. Trần Văn Thể,陳 文 体,陳文体,Trần Văn Thể,3,3,True,OK
+230,171,MAIN,16. Đặng Văn Luận,鄧 文 論,鄧文論,Đặng Văn Luận,3,3,True,OK
+231,171,MAIN,1. Lê Văn Phái,黎 文 派,黎文派,Lê Văn Phái,3,3,True,OK
+232,171,MAIN,2. Lương Hữu Lý,梁 有李,梁有李,Lương Hữu Lý,3,3,True,OK
+233,172,MAIN,3. Nguyễn Văn Tấn,阮 文 縉,阮文縉,Nguyễn Văn Tấn,3,3,True,OK
+234,172,MAIN,4. Trần Khải Địch,陳 啟 迪,陳啟迪,Trần Khải Địch,3,3,True,OK
+235,172,MAIN,5. Võ Phong Mậu,武 風 懋,武風懋,Võ Phong Mậu,3,3,True,OK
+236,172,MAIN,1. Phạm Văn Hành,范 文 衡,范文衡,Phạm Văn Hành,3,3,True,OK
+237,173,MAIN,2. Lê Cự Hải,黎 巨 海,黎巨海,Lê Cự Hải,3,3,True,OK
+238,173,MAIN,3. Trần Kỳ Phong,陳 奇 峰,陳奇峰,Trần Kỳ Phong,3,3,True,OK
+239,173,MAIN,4. Võ Văn Hành,武 文 行,武文行,Võ Văn Hành,3,3,True,OK
+240,173,MAIN,5. Lê Dưỡng,黎瀁,黎瀁,Lê Dưỡng,2,2,True,OK
+241,173,MAIN,6. Trần Trung,陳 忠,陳忠,Trần Trung,2,2,True,OK
+242,173,MAIN,7. Đoàn Diệu,段 耀,段耀,Đoàn Diệu,2,2,True,OK
+243,174,MAIN,8. Nguyễn Trọng Trì,阮 仲 箎,阮仲箎,Nguyễn Trọng Trì,3,3,True,OK
+244,174,MAIN,9. Bùi Đản,裴 誕,裴誕,Bùi Đản,2,2,True,OK
+245,174,MAIN,10. Nguyễn Hữu Siêu,阮 有 超,阮有超,Nguyễn Hữu Siêu,3,3,True,OK
+246,174,MAIN,11. Lê Văn Cơ,黎 文 基,黎文基,Lê Văn Cơ,3,3,True,OK
+247,174,MAIN,12. Nguyễn Kiêm,阮 兼,阮兼,Nguyễn Kiêm,2,2,True,OK
+248,175,MAIN,1. Nguyễn Khởi,阮 愷,阮愷,Nguyễn Khởi,2,2,True,OK
+249,175,MAIN,2. Phạm Hữu Mô,范 有 模,范有模,Phạm Hữu Mô,3,3,True,OK
+250,175,MAIN,3. Nguyễn Hữu Thục,阮 有 俶,阮有俶,Nguyễn Hữu Thục,3,3,True,OK
+251,175,MAIN,4. Trần Hữu Gia,陳 有 嘉,陳有嘉,Trần Hữu Gia,3,3,True,OK
+252,175,MAIN,5. Cao Văn Duy,高 文 維,高文維,Cao Văn Duy,3,3,True,OK
+253,176,MAIN,6. Nguyễn Tư,阮 滋,阮滋,Nguyễn Tư,2,2,True,OK
+254,176,MAIN,7. Võ Vinh,武 榮,武榮,Võ Vinh,2,2,True,OK
+255,176,MAIN,8. Đỗ Tấn Thiện,杜 進 膳,杜進膳,Đỗ Tấn Thiện,3,3,True,OK
+256,176,MAIN,9. Phan Văn Úy,潘 文 蔚,潘文蔚,Phan Văn Úy,3,3,True,OK
+257,176,MAIN,10. Lê Đăng Tuyển,黎 登 選,黎登選,Lê Đăng Tuyển,3,3,True,OK
+258,176,MAIN,11. Nguyễn Viết Trực,阮 曰 直,阮曰直,Nguyễn Viết Trực,3,3,True,OK
+259,177,MAIN,1. Trần Cư,陳 琚,陳琚,Trần Cư,2,2,True,OK
+260,177,MAIN,2. Bùi Tuyển,裴 選,裴選,Bùi Tuyển,2,2,True,OK
+261,177,MAIN,3. Lưu Truy,劉 追,劉追,Lưu Truy,2,2,True,OK
+262,177,MAIN,4. Phan Hiển,潘 顯,潘顯,Phan Hiển,2,2,True,OK
+263,177,MAIN,5. Trần Đệ,陳 遰,陳遰,Trần Đệ,2,2,True,OK
+264,178,MAIN,6. Nguyễn Mậu Thụ,阮 茂 樹,阮茂樹,Nguyễn Mậu Thụ,3,3,True,OK
+265,178,MAIN,7. Nguyễn Du,阮 瑜,阮瑜,Nguyễn Du,2,2,True,OK
+266,178,MAIN,8. Bùi Thanh Quang,裴 清 光,裴清光,Bùi Thanh Quang,3,3,True,OK
+267,178,MAIN,9. Lê Tựu Khiết,黎 就 潔,黎就潔,Lê Tựu Khiết,3,3,True,OK
+268,178,MAIN,10. Nguyễn Kiều,阮 喬,阮喬,Nguyễn Kiều,2,2,True,OK
+269,179,MAIN,11. Bùi Doãn,裴 允,裴允,Bùi Doãn,2,2,True,OK
+270,179,MAIN,1. Phạm Văn Chất,范 文 質,范文質,Phạm Văn Chất,3,3,True,OK
+271,179,MAIN,2. Nguyễn Văn Quýnh,阮 文 炯,阮文炯,Nguyễn Văn Quýnh,3,3,True,OK
+272,179,MAIN,3. Nguyễn Phong,阮[IMG],阮僼,Nguyễn Phong,2,2,True,ANOM#15:INLINE_IMG:CONFIRMED
+273,179,MAIN,4. Nguyễn Chánh,阮 正,阮正,Nguyễn Chánh,2,2,True,OK
+274,180,MAIN,5. Võ Dương,武 楊,武楊,Võ Dương,2,2,True,OK
+275,180,MAIN,6. Trần Chuyết,陳 拙,陳拙,Trần Chuyết,2,2,True,OK
+276,180,MAIN,7. Phạm Văn Nga,范 文[IMG],范文誐,Phạm Văn Nga,3,3,True,ANOM#16:INLINE_IMG:CONFIRMED
+277,180,MAIN,8. Nguyễn Thừa Lương,阮 乘 涼,阮乘涼,Nguyễn Thừa Lương,3,3,True,OK
+278,180,MAIN,9. Nguyễn Mại,阮 邁,阮邁,Nguyễn Mại,2,2,True,OK
+279,180,MAIN,10. Trần Văn Tấn,陳 文 晉,陳文晉,Trần Văn Tấn,3,3,True,OK
+280,180,MAIN,11. Trần Quang Du,陳 光 愉,陳光愉,Trần Quang Du,3,3,True,OK
+281,181,MAIN,12. Phạm Kiều,范 喬,范喬,Phạm Kiều,2,2,True,OK
+282,181,MAIN,13. Dương Quỳnh,楊 琼,楊琼,Dương Quỳnh,2,2,True,OK
+283,181,MAIN,14. Huỳnh Dĩnh,黃 穎,黃穎,Huỳnh Dĩnh,2,2,True,OK
+284,181,MAIN,15. Phạm Chuyên,范 顓,范顓,Phạm Chuyên,2,2,True,OK
+285,181,MAIN,16. Đinh Văn Chánh,丁 文 正,丁文正,Đinh Văn Chánh,3,3,True,OK
+286,182,MAIN,17. Lê Trung Đình,黎 中 亭,黎中亭,Lê Trung Đình,3,3,True,OK
+287,182,MAIN,18. Dương Đình Thạc,楊 廷 碩,楊廷碩,Dương Đình Thạc,3,3,True,OK
+288,182,MAIN,1. Lê Thân,黎 紳,黎紳,Lê Thân,2,2,True,OK
+289,182,MAIN,2. Nguyễn Hân,阮[IMG],阮劤,Nguyễn Hân,2,2,True,ANOM#17:INLINE_IMG:CONFIRMED
+290,183,MAIN,3. Nguyễn Táp,阮 颯,阮颯,Nguyễn Táp,2,2,True,OK
+291,183,MAIN,4. Nguyễn Nhuận,阮 潤,阮潤,Nguyễn Nhuận,2,2,True,OK
+292,183,MAIN,5. Nguyễn Khắc Cẩn,阮 克 謹,阮克謹,Nguyễn Khắc Cẩn,3,3,True,OK
+293,183,MAIN,6. Đặng Châu,鄧 珠,鄧珠,Đặng Châu,2,2,True,OK
+294,183,MAIN,7. Mai Xuân Thưởng,枚 春 賞,枚春賞,Mai Xuân Thưởng,3,3,True,OK
+295,183,MAIN,8. Nguyễn Du,阮 瑜,阮瑜,Nguyễn Du,2,2,True,OK
+296,184,MAIN,1. Lê Dương,黎 楊,黎楊,Lê Dương,2,2,True,OK
+297,184,MAIN,2. Đỗ Quân,杜 筠,杜筠,Đỗ Quân,2,2,True,OK
+298,184,MAIN,3. Hồ Sĩ Tạo,胡 士 造,胡士造,Hồ Sĩ Tạo,3,3,True,OK
+299,184,MAIN,4. Võ Văn Quang,武 文 光,武文光,Võ Văn Quang,3,3,True,OK
+300,185,MAIN,5. Nguyễn Xuân Chi,阮 春 枝,阮春枝,Nguyễn Xuân Chi,3,3,True,OK
+301,185,MAIN,6. Văn Hội Hữu,文 會 友,文會友,Văn Hội Hữu,3,3,True,OK
+302,185,MAIN,7. Trừ Hữu Đức,除 有惪,除有惪,Trừ Hữu Đức,3,3,True,OK
+303,185,MAIN,8. Nguyễn Đức,阮 德,阮德,Nguyễn Đức,2,2,True,OK
+304,185,MAIN,9. Nguyễn Nhu,阮 濡,阮濡,Nguyễn Nhu,2,2,True,OK
+305,185,MAIN,10. Nguyễn Đại,阮 岱,阮岱,Nguyễn Đại,2,2,True,OK
+306,185,MAIN,11. Phan Lâm,潘 霖,潘霖,Phan Lâm,2,2,True,OK
+307,185,MAIN,12. Lê Ngải,黎 艾,黎艾,Lê Ngải,2,2,True,OK
+308,186,MAIN,13. Trương Quang Phùng,張 光 逢,張光逢,Trương Quang Phùng,3,3,True,OK
+309,186,MAIN,14. Ngô Tỉnh,吳省,吳省,Ngô Tỉnh,2,2,True,OK
+310,186,MAIN,15. Cao Cang,高 崗,高崗,Cao Cang,2,2,True,OK
+311,186,MAIN,16. Bùi Truy,裴 追,裴追,Bùi Truy,2,2,True,OK
+312,186,MAIN,17. Cao Đệ,高 第,高第,Cao Đệ,2,2,True,OK
+313,187,MAIN,1. Dương Huy,楊 煇,楊煇,Dương Huy,2,2,True,OK
+314,187,MAIN,2. Nguyễn Truân,阮 諄,阮諄,Nguyễn Truân,2,2,True,OK
+315,187,MAIN,3. Trương Giao,張[IMG],張珓,Trương Giao,2,2,True,ANOM#18:INLINE_IMG:CONFIRMED
+316,187,MAIN,4. Vũ Văn Quý,武 文 貴,武文貴,Vũ Văn Quý,3,3,True,OK
+317,187,MAIN,5. Bùi Dự,裴 [IMG],裴璵,Bùi Dự,2,2,True,ANOM#19:INLINE_IMG:CONFIRMED
+318,188,MAIN,6. Đào Phan Duân,陶 潘 筠,陶潘筠,Đào Phan Duân,3,3,True,OK
+319,188,MAIN,7. Nguyễn Giám,阮 監,阮監,Nguyễn Giám,2,2,True,OK
+320,188,MAIN,8. Trần Văn Tuần,陳 文 紃,陳文紃,Trần Văn Tuần,3,3,True,OK
+321,188,MAIN,9. Bùi Trọng Cung,裴仲 恭,裴仲恭,Bùi Trọng Cung,3,3,True,OK
+322,188,MAIN,10. Phan Võ Oánh,潘 武 瑩,潘武瑩,Phan Võ Oánh,3,3,True,OK
+323,189,MAIN,11. Trương Quang Kỳ,張 光[IMG],張光愭,Trương Quang Kỳ,3,3,True,ANOM#20:INLINE_IMG:CONFIRMED
+324,189,MAIN,12. Nguyễn Giáo,阮 教,阮教,Nguyễn Giáo,2,2,True,OK
+325,189,MAIN,13. Đinh Hữu Quang,丁 有 光,丁有光,Đinh Hữu Quang,3,3,True,OK
+326,189,MAIN,14. Đoàn Thúc Vĩ,段 叔 韙,段叔韙,Đoàn Thúc Vĩ,3,3,True,OK
+327,190,MAIN,15. Đinh Trọng Cát,丁 仲 吉,丁仲吉,Đinh Trọng Cát,3,3,True,OK
+328,190,MAIN,16. Nguyễn Bá Côn,阮 伯 琨,阮伯琨,Nguyễn Bá Côn,3,3,True,OK
+329,190,MAIN,17. Nguyễn Văn Ngoạn,阮 文 玩,阮文玩,Nguyễn Văn Ngoạn,3,3,True,OK
+330,190,MAIN,18. Nguyễn Văn Bính,阮 文 柄,阮文柄,Nguyễn Văn Bính,3,3,True,OK
+331,191,MAIN,19. Phạm Tấn,范 搢,范搢,Phạm Tấn,2,2,True,OK
+332,191,MAIN,1. Phạm Hào,范 豪,范豪,Phạm Hào,2,2,True,OK
+333,191,MAIN,2. Đồng Cát Phủ,同 吉 甫,同吉甫,Đồng Cát Phủ,3,3,True,OK
+334,191,MAIN,3. Võ Phụng Cang,武 鳳 岡,武鳳岡,Võ Phụng Cang,3,3,True,OK
+335,192,MAIN,4. Trần Kỳ Xương,陳 其 昌,陳其昌,Trần Kỳ Xương,3,3,True,OK
+336,192,MAIN,5. Lê Tấn,黎 縉,黎縉,Lê Tấn,2,2,True,OK
+337,192,MAIN,6. Nguyễn Du,阮 瑜,阮瑜,Nguyễn Du,2,2,True,OK
+338,192,MAIN,7. Đào Bá Quát,陶 伯 适,陶伯适,Đào Bá Quát,3,3,True,OK
+339,192,MAIN,8. Thái Đình Nghiễn,蔡 廷 硯,蔡廷硯,Thái Đình Nghiễn,3,3,True,OK
+340,192,MAIN,9. Trần Thục,陳 淑,陳淑,Trần Thục,2,2,True,OK
+341,192,MAIN,10. Nguyễn Đức Viễn,阮 德 遠,阮德遠,Nguyễn Đức Viễn,3,3,True,OK
+342,193,MAIN,11. Nguyễn Lương,阮 良,阮良,Nguyễn Lương,2,2,True,OK
+343,193,MAIN,12. Trương Hân,張 忻,張忻,Trương Hân,2,2,True,OK
+344,193,MAIN,13. Phạm Khuếch,范[IMG],范擴,Phạm Khuếch,2,2,True,ANOM#21:INLINE_IMG:CONFIRMED
+345,193,MAIN,14. Nguyễn Đình Quản,阮 廷 筦,阮廷筦,Nguyễn Đình Quản,3,3,True,OK
+346,193,MAIN,15. Nguyễn Mân,阮 玟,阮玟,Nguyễn Mân,2,2,True,OK
+347,193,MAIN,16. Võ Chức,武 織,武織,Võ Chức,2,2,True,OK
+348,194,MAIN,17. Trần Tuyên,陳 瑄,陳瑄,Trần Tuyên,2,2,True,OK
+349,194,MAIN,18. Võ Đôn Luân,武 敦 倫,武敦倫,Võ Đôn Luân,3,3,True,OK
+350,194,MAIN,1. Tạ Hàm,謝[IMG],謝瑊,Tạ Hàm,2,2,True,ANOM#22:INLINE_IMG:CONFIRMED
+351,194,MAIN,2. Trương Quang Quỳ,張 光 逵,張光逵,Trương Quang Quỳ,3,3,True,OK
+352,195,MAIN,3. Trần Quý Phụng,陳 季 琫,陳季琫,Trần Quý Phụng,3,3,True,OK
+353,195,MAIN,4. Ngô Đại Hanh,吳 大 亨,吳大亨,Ngô Đại Hanh,3,3,True,OK
+354,195,MAIN,5. Võ Thiếu Trinh,武 少 湞,武少湞,Võ Thiếu Trinh,3,3,True,OK
+355,195,MAIN,6. Đặng Triêm,鄧 沾,鄧沾,Đặng Triêm,2,2,True,OK
+356,196,MAIN,7. Hồ Sĩ Đạo,胡 士 道,胡士道,Hồ Sĩ Đạo,3,3,True,OK
+357,196,ALT_NAME,(Tên cũ là Hồ Sĩ Tuyển ),胡 士 選,胡士選,Hồ Sĩ Tuyển,3,3,True,OK
+358,196,MAIN,8. Nguyễn Phan,阮 璠,阮璠,Nguyễn Phan,2,2,True,OK
+359,196,MAIN,9. Đặng Cao Đệ,鄧 高 第,鄧高第,Đặng Cao Đệ,3,3,True,OK
+360,196,MAIN,10. Nguyễn Phàn,阮 攀,阮攀,Nguyễn Phàn,2,2,True,OK
+361,197,MAIN,11. Mai Phong,枚 豊,枚豊,Mai Phong,2,2,True,OK
+362,197,MAIN,12. Nguyễn Vụ,阮 [IMG],阮敄,Nguyễn Vụ,2,2,True,ANOM#23:INLINE_IMG:CONFIRMED
+363,197,MAIN,13. Bùi Hữu Chí,裴 有 志,裴有志,Bùi Hữu Chí,3,3,True,OK
+364,197,MAIN,14. Võ Huyên,武 烜,武烜,Võ Huyên,2,2,True,OK
+365,197,MAIN,15. Nguyễn Vĩ,阮 瑋,阮瑋,Nguyễn Vĩ,2,2,True,OK
+366,198,MAIN,16. Trà Quý Tiếp,茶 季 揖,茶季揖,Trà Quý Tiếp,3,3,True,OK
+367,198,MAIN,17. Trần Lê Hàm,陳 黎 [IMG],陳黎諴,Trần Lê Hàm,3,3,True,ANOM#24:INLINE_IMG:CONFIRMED
+368,198,MAIN,18. Phương Xuân,方 春,方春,Phương Xuân,2,2,True,OK
+369,198,MAIN,19. Tô Thành,蘇 城,蘇城,Tô Thành,2,2,True,OK
+370,198,MAIN,20. Nguyễn Hữu Chánh,阮 有 政,阮有政,Nguyễn Hữu Chánh,3,3,True,OK
+371,198,MAIN,21. Lê Trung Khoản,黎 忠 欸,黎忠欸,Lê Trung Khoản,3,3,True,OK
+372,199,MAIN,22. Phan Ý,潘 意,潘意,Phan Ý,2,2,True,OK
+373,199,MAIN,23. Lê Mại,黎 邁,黎邁,Lê Mại,2,2,True,OK
+374,199,MAIN,24. Lê Chi,黎 芝,黎芝,Lê Chi,2,2,True,OK
+375,200,MAIN,1. Lê Đức Dĩnh,黎 德 穎,黎德穎,Lê Đức Dĩnh,3,3,True,OK
+376,200,MAIN,2. Dương Tự Trác,楊 嗣[IMG],楊嗣琸,Dương Tự Trác,3,3,True,ANOM#25:INLINE_IMG:CONFIRMED
+377,200,MAIN,3. Lê Đình Cẩn,黎 廷 瑾,黎廷瑾,Lê Đình Cẩn,3,3,True,OK
+378,201,MAIN,4. Lâm Tăng Sum,林 增 森,林增森,Lâm Tăng Sum,3,3,True,OK
+379,201,MAIN,5. Lê Trung Kinh,黎 忠 京,黎忠京,Lê Trung Kinh,3,3,True,OK
+380,201,MAIN,6. Phạm Tuyển,范 選,范選,Phạm Tuyển,2,2,True,OK
+381,201,MAIN,7. Lê Huỳnh Lưu,黎 黃 流,黎黃流,Lê Huỳnh Lưu,3,3,True,OK
+382,202,MAIN,8. Phan Hành,潘 衡,潘衡,Phan Hành,2,2,True,OK
+383,202,MAIN,9. Nguyễn Sủy,阮 揣,阮揣,Nguyễn Sủy,2,2,True,OK
+384,202,MAIN,10. Ưng Dinh,膺 營,膺營,Ưng Dinh,2,2,True,OK
+385,202,MAIN,11. Mai Văn Quý,枚 文 貴,枚文貴,Mai Văn Quý,3,3,True,OK
+386,203,MAIN,12. Đoàn Tố,段 愫,段愫,Đoàn Tố,2,2,True,OK
+387,203,MAIN,13. Thân Trọng Thoan,申 仲悛,申仲悛,Thân Trọng Thoan,3,3,True,OK
+388,203,MAIN,14. Nguyễn Trung Khác,阮 忠 恪,阮忠恪,Nguyễn Trung Khác,3,3,True,OK
+389,203,MAIN,15. Nguyễn Sủng,阮 寵,阮寵,Nguyễn Sủng,2,2,True,OK
+390,204,MAIN,16. Lê Bá Dự,黎 伯 [IMG],黎伯璵,Lê Bá Dự,3,3,True,ANOM#26:INLINE_IMG:CONFIRMED
+391,204,MAIN,17. Đào Trọng Tập,陶 仲 緝,陶仲緝,Đào Trọng Tập,3,3,True,OK
+392,204,MAIN,18. Lâm Văn Bính,林 文 炳,林文炳,Lâm Văn Bính,3,3,True,OK
+393,205,MAIN,1. Lê Truân,黎 諄,黎諄,Lê Truân,2,2,True,OK
+394,205,MAIN,2. Trần Quý Hàm,陳 季 [IMG],陳季諴,Trần Quý Hàm,3,3,True,ANOM#27:INLINE_IMG:CONFIRMED
+395,205,MAIN,3. Huỳnh Bá Mân,黃 伯 玟,黃伯玟,Huỳnh Bá Mân,3,3,True,OK
+396,205,MAIN,4. TrầnHoán,陳 煥,陳煥,Trần Hoán,2,2,True,SPACE_FIX_VIET
+397,205,MAIN,5. Lê Đức Huy,黎 德 輝,黎德輝,Lê Đức Huy,3,3,True,OK
+398,206,MAIN,6. Nguyễn Cang Kỷ,阮 綱 紀,阮綱紀,Nguyễn Cang Kỷ,3,3,True,OK
+399,206,MAIN,7. Nguyễn Doãn Nguyên,阮 允 元,阮允元,Nguyễn Doãn Nguyên,3,3,True,OK
+400,206,MAIN,8. Phạm Đàm,范 譚,范譚,Phạm Đàm,2,2,True,OK
+401,206,MAIN,9. Trần Nguyên Thiệp,陳 元 涉,陳元涉,Trần Nguyên Thiệp,3,3,True,OK
+402,206,MAIN,10. Đặng Lang,鄧 琅,鄧琅,Đặng Lang,2,2,True,OK
+403,207,MAIN,11. Đào Duy Phiên,陶 惟 潘,陶惟潘,Đào Duy Phiên,3,3,True,OK
+404,207,MAIN,12. Đinh Bá Cẩn,丁伯 瑾,丁伯瑾,Đinh Bá Cẩn,3,3,True,OK
+405,208,MAIN,1. Lê Trình Thoại,黎 呈 瑞,黎呈瑞,Lê Trình Thoại,3,3,True,OK
+406,208,MAIN,2.Võ Khắc Khoan,武 克 寬,武克寬,Võ Khắc Khoan,3,3,True,OK
+407,208,MAIN,3. Phan Như Ý,潘 如 意,潘如意,Phan Như Ý,3,3,True,OK
+408,208,MAIN,4. Trần Thường,陳 常,陳常,Trần Thường,2,2,True,OK
+409,209,MAIN,5. Đỗ Huy,杜 煇,杜煇,Đỗ Huy,2,2,True,OK
+410,209,MAIN,6. Trương Trọng Cầu,張 仲 逑,張仲逑,Trương Trọng Cầu,3,3,True,OK
+411,209,MAIN,7. Nguyễn Trung Trinh,阮 忠 貞,阮忠貞,Nguyễn Trung Trinh,3,3,True,OK
+412,209,MAIN,8. Lê Luân,黎 掄,黎掄,Lê Luân,2,2,True,OK
+413,210,MAIN,9. Phan BáVỹ,潘 伯 瑋,潘伯瑋,Phan Bá Vỹ,3,3,True,SPACE_FIX_VIET
+414,210,MAIN,10. Nguyễn Trọng Nhã,阮 仲 雅,阮仲雅,Nguyễn Trọng Nhã,3,3,True,OK
+415,210,MAIN,11. Nguyễn Liên,阮 蓮,阮蓮,Nguyễn Liên,2,2,True,OK
+416,210,MAIN,12. Lê Đức Tuấn,黎 德 俊,黎德俊,Lê Đức Tuấn,3,3,True,OK
+417,210,MAIN,13. Trần Mậu,陳 茂,陳茂,Trần Mậu,2,2,True,OK
+418,211,MAIN,14.Lê Lương,黎 樑,黎樑,Lê Lương,2,2,True,OK
+419,211,MAIN,15.Phạm Hữu Văn,范 有 文,范有文,Phạm Hữu Văn,3,3,True,OK
+420,211,MAIN,16.Phạm Thiếu Am,范 少 淹,范少淹,Phạm Thiếu Am,3,3,True,OK
+421,212,MAIN,1. Trần Phan,陳 璠,陳璠,Trần Phan,2,2,True,OK
+422,212,MAIN,2. Trần Đình Thoại,陳 廷 瑞,陳廷瑞,Trần Đình Thoại,3,3,True,OK
+423,212,MAIN,3. Trần Duy Hoài,陳 惟 懷,陳惟懷,Trần Duy Hoài,3,3,True,OK
+424,213,MAIN,4. Đặng Thành Mẫn,鄧 成 敏,鄧成敏,Đặng Thành Mẫn,3,3,True,OK
+425,213,MAIN,5. Lê Giảng,黎 講,黎講,Lê Giảng,2,2,True,OK
+426,213,MAIN,6. Nguyễn Ngọc Huỳnh,阮 玉 璜,阮玉璜,Nguyễn Ngọc Huỳnh,3,3,True,OK
+427,213,MAIN,7. Lê Doãn Sằn,黎 允 莘,黎允莘,Lê Doãn Sằn,3,3,True,OK
+428,213,MAIN,8. Đào Duẫn,陶 笋,陶笋,Đào Duẫn,2,2,True,OK
+429,214,MAIN,9. Trần Văn Trạch,陳 文 澤,陳文澤,Trần Văn Trạch,3,3,True,OK
+430,214,MAIN,10. Hồ Kỳ Trân,胡 奇 珍,胡奇珍,Hồ Kỳ Trân,3,3,True,OK
+431,214,MAIN,11. Nguyễn Thành Bích,阮 成 碧,阮成碧,Nguyễn Thành Bích,3,3,True,OK
+432,214,MAIN,12. Trương Đình Văn,張 廷 文,張廷文,Trương Đình Văn,3,3,True,OK
+433,215,MAIN,13. Nguyễn Xuân Quang,阮 春 光,阮春光,Nguyễn Xuân Quang,3,3,True,OK
+434,215,MAIN,14. Trần Khắc Đôn,陳 克 惇,陳克惇,Trần Khắc Đôn,3,3,True,OK
+435,215,MAIN,15. Bùi Chước,裴 灼,裴灼,Bùi Chước,2,2,True,OK
+436,215,MAIN,16. Lê Khắc Thành,黎 克 誠,黎克誠,Lê Khắc Thành,3,3,True,OK
+437,215,MAIN,17. Lê Bính,黎 炳,黎炳,Lê Bính,2,2,True,OK
+438,216,MAIN,18. Vũ Liêm Sơn,武 廉 山,武廉山,Vũ Liêm Sơn,3,3,True,OK
+439,216,MAIN,1. Đặng Thành Đôn,鄧 成 敦,鄧成敦,Đặng Thành Đôn,3,3,True,OK
+440,217,MAIN,2. Đặng Trác Văn,鄧 琢 文,鄧琢文,Đặng Trác Văn,3,3,True,OK
+441,217,MAIN,3. Huỳnh Cự,黃 詎,黃詎,Huỳnh Cự,2,2,True,OK
+442,217,MAIN,4. Nguyễn Bổng,阮 [IMG],阮琫,Nguyễn Bổng,2,2,True,ANOM#28:INLINE_IMG:CONFIRMED
+443,217,MAIN,5. Nguyễn Dị,阮 [IMG],阮禩,Nguyễn Dị,2,2,True,ANOM#29:INLINE_IMG:CONFIRMED
+444,217,MAIN,6. Hồ Như Kính,胡 如 敬,胡如敬,Hồ Như Kính,3,3,True,OK
+445,218,MAIN,7. Hoàng Xuân Quyên,黃 春 溳,黃春溳,Hoàng Xuân Quyên,3,3,True,OK
+446,218,MAIN,8. Huỳnh Xước,黃 綽,黃綽,Huỳnh Xước,2,2,True,OK
+447,218,MAIN,9. Nguyễn Đình Bách,阮 廷 柏,阮廷柏,Nguyễn Đình Bách,3,3,True,OK
+448,218,MAIN,10.Võ Đình Phương,武 廷 芳,武廷芳,Võ Đình Phương,3,3,True,OK
+449,219,MAIN,11. Trần Đình Tân,陳 廷 賓,陳廷賓,Trần Đình Tân,3,3,True,OK
+450,219,MAIN,12. Mai Xuân Viên,枚 春 圓,枚春圓,Mai Xuân Viên,3,3,True,OK
+451,219,ALT_NAME,(Tên cũ là Mai Xuân Sum ),枚 春 森,枚春森,Mai Xuân Sum,3,3,True,OK
+452,219,MAIN,13. Đỗ Văn Yêm,杜 文 淹,杜文淹,Đỗ Văn Yêm,3,3,True,OK
+453,219,ALT_NAME,(Tên cũ là Đỗ Xuân Cật ),杜 春誥,杜春誥,Đỗ Xuân Cật,3,3,True,OK
+454,219,MAIN,14. Lê Thế,黎 貰,黎貰,Lê Thế,2,2,True,OK
+455,219,ALT_NAME,(Tên cũ là Lê Trinh ),黎貞,黎貞,Lê Trinh,2,2,True,OK
+456,219,MAIN,15. Nguyễn Viết Duy,阮 曰 唯,阮曰唯,Nguyễn Viết Duy,3,3,True,OK
+457,220,MAIN,16. Hồ Đình Lan,胡 廷 蘭,胡廷蘭,Hồ Đình Lan,3,3,True,OK
+458,220,MAIN,17. Nguyễn Thạc,阮 碩,阮碩,Nguyễn Thạc,2,2,True,OK
+459,220,MAIN,18. Bùi Cạnh,裴 競,裴競,Bùi Cạnh,2,2,True,OK
+460,221,MAIN,1. Phạm Trinh,范 禎,范禎,Phạm Trinh,2,2,True,OK
+461,221,MAIN,2. Lương Trọng Hối,梁 仲 悔,梁仲悔,Lương Trọng Hối,3,3,True,OK
+462,221,MAIN,3. Ưng Khang,膺 [IMG],膺漮,Ưng Khang,2,2,True,ANOM#30:INLINE_IMG:CONFIRMED
+463,221,MAIN,4. Trần Đình Hiến,陳 廷 獻,陳廷獻,Trần Đình Hiến,3,3,True,OK
+464,221,MAIN,5. Lê Huỳnh Hà,黎 黃 河,黎黃河,Lê Huỳnh Hà,3,3,True,OK
+465,222,MAIN,6. Tạ Chương Phùng,謝 章 縫,謝章縫,Tạ Chương Phùng,3,3,True,OK
+466,222,MAIN,7. Bùi Phụ Nghiệp,裴 輔 [IMG],裴輔澲,Bùi Phụ Nghiệp,3,3,True,ANOM#31:INLINE_IMG:CONFIRMED
+467,222,MAIN,8. Phạm Đình Giáp,范 廷 [IMG],范廷玾,Phạm Đình Giáp,3,3,True,ANOM#32:INLINE_IMG:CONFIRMED
+468,222,MAIN,9. Nguyễn Tạo,阮 造,阮造,Nguyễn Tạo,2,2,True,OK
+469,223,MAIN,10. Lê Văn Duy,黎 文 惟,黎文惟,Lê Văn Duy,3,3,True,OK
+470,223,MAIN,11. Lê Văn Khôi,黎 文 恢,黎文恢,Lê Văn Khôi,3,3,True,OK
+471,223,MAIN,12. Văn Vỹ,文 緯,文緯,Văn Vỹ,2,2,True,OK
+472,226,MAIN,1. Hoàng Văn Đản,黃 文 亶,黃文亶,Hoàng Văn Đản,3,3,True,OK
+473,226,MAIN,2. Nguyễn Bá Thịnh,阮 伯 盛,阮伯盛,Nguyễn Bá Thịnh,3,3,True,OK
+474,227,MAIN,3. Hoàng Quốc Điều,黃 國 調,黃國調,Hoàng Quốc Điều,3,3,True,OK
+475,227,MAIN,4. Lý Nguyễn Hào,李 阮 [IMG],李阮儫,Lý Nguyễn Hào,3,3,True,ANOM#33:INLINE_IMG:CONFIRMED
+476,227,MAIN,5. Phạm Đình Thoan,范 廷 逡,范廷逡,Phạm Đình Thoan,3,3,True,OK
+477,227,MAIN,6. Nguyễn Thuyên,阮 詮,阮詮,Nguyễn Thuyên,2,2,True,OK
+478,227,MAIN,7. Nguyễn Lê Đức,阮 黎 德,阮黎德,Nguyễn Lê Đức,3,3,True,OK
+479,227,ALT_NAME,(Sau đổi thành Nguyễn Văn Đức ),阮 文 德,阮文德,Nguyễn Văn Đức,3,3,True,OK
+480,228,MAIN,8. Đặng Văn Chiểu,鄧 文召,鄧文召,Đặng Văn Chiểu,3,3,True,OK
+481,228,ALT_NAME,"(Sau đổi thành Đặng Văn Hòa , rồi lại đổi thành Đặng Văn",鄧 文和,鄧文和,Đặng Văn Hòa,3,3,True,WRAPPED_ALT_NAME_SPLIT (PDF verified)
+482,228,ALT_NAME,Thiêm ),鄧 文 添,鄧文添,Đặng Văn Thiêm,3,3,True,WRAPPED_ALT_NAME_SPLIT (PDF verified)
+483,228,MAIN,9. Trần Văn Tú,陳 文 繡,陳文繡,Trần Văn Tú,3,3,True,OK
+484,229,MAIN,1. Nguyễn Đăng Ngạn,阮 登 岸,阮登岸,Nguyễn Đăng Ngạn,3,3,True,OK
+485,229,MAIN,2. Đoàn Bá Trinh,段 伯 [IMG],段伯寊,Đoàn Bá Trinh,3,3,True,ANOM#34:INLINE_IMG:CONFIRMED
+486,229,MAIN,3. Nguyễn Văn Thành,阮 文 誠,阮文誠,Nguyễn Văn Thành,3,3,True,OK
+487,229,MAIN,4. Phan Nhật Thạnh,潘 日晟,潘日晟,Phan Nhật Thạnh,3,3,True,OK
+488,229,MAIN,5. Lê Huệ,黎 惠,黎惠,Lê Huệ,2,2,True,OK
+489,229,MAIN,6. Thân Văn Duy,申 文 惟,申文惟,Thân Văn Duy,3,3,True,OK
+490,230,MAIN,7. Trần Văn Nhiễm,陳 文 染,陳文染,Trần Văn Nhiễm,3,3,True,OK
+491,230,MAIN,8. Phạm Đình Học,范 廷 學,范廷學,Phạm Đình Học,3,3,True,OK
+492,230,MAIN,9. Trương Đăng Quế,張 登 桂,張登桂,Trương Đăng Quế,3,3,True,OK
+493,231,MAIN,10. Đinh Doãn Trung,丁 允 中,丁允中,Đinh Doãn Trung,3,3,True,OK
+494,231,MAIN,11. Nguyễn Khắc Biểu,阮 克 表,阮克表,Nguyễn Khắc Biểu,3,3,True,OK
+495,231,MAIN,12. Doãn Văn Xuân,尹 文 春,尹文春,Doãn Văn Xuân,3,3,True,OK
+496,231,MAIN,13. Vũ Đĩnh,武 挺,武挺,Vũ Đĩnh,2,2,True,OK
+497,231,MAIN,14. Nguyễn Xuân Hải,阮 春 海,阮春海,Nguyễn Xuân Hải,3,3,True,OK
+498,231,MAIN,15. Nguyễn Văn Điển,阮 文 典,阮文典,Nguyễn Văn Điển,3,3,True,OK
+499,232,MAIN,16. Ngô Trọng Vĩ,吳 仲 偉,吳仲偉,Ngô Trọng Vĩ,3,3,True,OK
+500,232,MAIN,17. Nguyễn Nhân Lý,阮 仁 里,阮仁里,Nguyễn Nhân Lý,3,3,True,OK
+501,232,MAIN,1. Bùi Văn Lý,裴 文 理,裴文理,Bùi Văn Lý,3,3,True,OK
+502,232,MAIN,2. Phạm Hữu Nghi,范 有 儀,范有儀,Phạm Hữu Nghi,3,3,True,OK
+503,232,ALT_NAME,(Vốn có tên là Phạm Hồng Nghi ),范 鴻 儀,范鴻儀,Phạm Hồng Nghi,3,3,True,OK
+504,233,MAIN,3. Thân Văn Soạn,申 文 [IMG],申文㦏,Thân Văn Soạn,3,3,True,ANOM#35:INLINE_IMG:CONFIRMED
+505,233,MAIN,4. Phạm Văn Thiện,范 文 善,范文善,Phạm Văn Thiện,3,3,True,OK
+506,233,MAIN,5. Nguyễn Quốc Hoan,阮 國 驩,阮國驩,Nguyễn Quốc Hoan,3,3,True,OK
+507,233,MAIN,6. Phùng Nghĩa Phương,馮 義 方,馮義方,Phùng Nghĩa Phương,3,3,True,OK
+508,234,MAIN,7. Ngô Bá Tuấn,吳 伯 俊,吳伯俊,Ngô Bá Tuấn,3,3,True,OK
+509,234,MAIN,8. Lê Văn Lễ,黎 文 禮,黎文禮,Lê Văn Lễ,3,3,True,OK
+510,234,MAIN,9. Trần Văn Lưu,陳 文 留,陳文留,Trần Văn Lưu,3,3,True,OK
+511,234,MAIN,10. Lê Văn Hy,黎 文 禧,黎文禧,Lê Văn Hy,3,3,True,OK
+512,234,MAIN,11. Nguyễn Hữu Huỳnh,阮 有 黃,阮有黃,Nguyễn Hữu Huỳnh,3,3,True,OK
+513,235,MAIN,12. Tào Quang Lệ,曹 光 麗,曹光麗,Tào Quang Lệ,3,3,True,OK
+514,235,MAIN,13. Huỳnh Công Huyên,黃 公 烜,黃公烜,Huỳnh Công Huyên,3,3,True,OK
+515,235,MAIN,14. Đỗ Văn Du,杜 文 愈,杜文愈,Đỗ Văn Du,3,3,True,OK
+516,235,MAIN,15. Bùi Ngọc Chấn,裴 玉 振,裴玉振,Bùi Ngọc Chấn,3,3,True,OK
+517,235,MAIN,16. Nguyễn Văn Sơn,阮 文 山,阮文山,Nguyễn Văn Sơn,3,3,True,OK
+518,236,MAIN,1. Nguyễn Tịnh,阮 竝,阮竝,Nguyễn Tịnh,2,2,True,OK
+519,236,MAIN,2. Lê Huy Côn,黎 輝 琨,黎輝琨,Lê Huy Côn,3,3,True,OK
+520,236,MAIN,1. Lê Tập,黎 集,黎集,Lê Tập,2,2,True,OK
+521,237,MAIN,2. Hoàng Văn Thu,黃 文 收,黃文收,Hoàng Văn Thu,3,3,True,OK
+522,237,MAIN,3. Nguyễn Đức Hoan,阮 德 懽,阮德懽,Nguyễn Đức Hoan,3,3,True,OK
+523,237,MAIN,4. Lê Tư Duệ,黎 思 睿,黎思睿,Lê Tư Duệ,3,3,True,OK
+524,237,MAIN,5. Đỗ Bá Hồng,杜 伯 鴻,杜伯鴻,Đỗ Bá Hồng,3,3,True,OK
+525,237,ALT_NAME,(Sau đổi thành Đỗ Bá Đại ),杜 伯 大,杜伯大,Đỗ Bá Đại,3,3,True,OK
+526,238,MAIN,6. Trần Lý Đạo,陳 李 道,陳李道,Trần Lý Đạo,3,3,True,OK
+527,238,MAIN,7. Phan Khánh Hội,潘 慶 會,潘慶會,Phan Khánh Hội,3,3,True,OK
+528,238,MAIN,8. Phạm Lân,范 鄰,范鄰,Phạm Lân,2,2,True,OK
+529,238,MAIN,9. Lâm Duy Nghĩa,林 惟 義,林惟義,Lâm Duy Nghĩa,3,3,True,OK
+530,238,ALT_NAME,(Sau đổi thành Lâm Duy Thiếp ),林 惟 浹,林惟浹,Lâm Duy Thiếp,3,3,True,OK
+531,238,MAIN,10. Nguyễn Tất Thái,阮 必 泰,阮必泰,Nguyễn Tất Thái,3,3,True,OK
+532,239,MAIN,11. Trương Công Liêm,張 公 廉,張公廉,Trương Công Liêm,3,3,True,OK
+533,239,MAIN,12. Hoàng Văn Nhã,黃 文 雅,黃文雅,Hoàng Văn Nhã,3,3,True,OK
+534,239,MAIN,13. Lê Quốc Trinh,黎 國 楨,黎國楨,Lê Quốc Trinh,3,3,True,OK
+535,239,MAIN,1. Nguyễn Hàm Ninh,阮 咸 寧,阮咸寧,Nguyễn Hàm Ninh,3,3,True,OK
+536,240,MAIN,2. Lê Khánh Trinh,黎 慶 楨,黎慶楨,Lê Khánh Trinh,3,3,True,OK
+537,240,MAIN,3. Mai Công Bình,枚 公 評,枚公評,Mai Công Bình,3,3,True,OK
+538,240,MAIN,4. Trần Văn Đạo,陳 文 道,陳文道,Trần Văn Đạo,3,3,True,OK
+539,240,MAIN,5. Nguyễn Văn Hiến,阮 文 憲,阮文憲,Nguyễn Văn Hiến,3,3,True,OK
+540,240,ALT_NAME,(Sau đổi thành Nguyễn Danh Chấn ),阮 名 振,阮名振,Nguyễn Danh Chấn,3,3,True,OK
+541,240,MAIN,6. Đồng Thạc,同碩,同碩,Đồng Thạc,2,2,True,OK
+542,241,MAIN,7. Nguyễn Ba,阮 巴,阮巴,Nguyễn Ba,2,2,True,OK
+543,241,MAIN,8. Lê Bá Kính,黎 伯 敬,黎伯敬,Lê Bá Kính,3,3,True,OK
+544,241,MAIN,9. Nguyễn Tự,阮 叙,阮叙,Nguyễn Tự,2,2,True,OK
+545,241,MAIN,10. Nguyễn Bá Nghi,阮 伯 儀,阮伯儀,Nguyễn Bá Nghi,3,3,True,OK
+546,241,MAIN,11. Nguyễn Đức Chánh,阮 德 政,阮德政,Nguyễn Đức Chánh,3,3,True,OK
+547,242,MAIN,12. Nguyễn Văn Thạnh,阮 文 盛,阮文盛,Nguyễn Văn Thạnh,3,3,True,OK
+548,242,MAIN,1. Nguyễn Hữu Hằng,阮 有 恒,阮有恒,Nguyễn Hữu Hằng,3,3,True,OK
+549,242,ALT_NAME,(Sau đổi thành Nguyễn Hữu Huyên ),阮 有 烜,阮有烜,Nguyễn Hữu Huyên,3,3,True,OK
+550,242,MAIN,2. Nguyễn Khuê,阮 奎,阮奎,Nguyễn Khuê,2,2,True,OK
+551,242,ALT_NAME,(Sau đổi thành Nguyễn Chính ),阮 正,阮正,Nguyễn Chính,2,2,True,OK
+552,242,MAIN,3. (...) Đức Thành... (Mộc bản bị mất chữ),德 成,德成,Đức Thành,2,2,True,MISSING_SURNAME_ON_WOODBLOCK (kept per user decision)
+553,243,MAIN,4. (...) Xuân Bảng...,春 榜,春榜,Xuân Bảng,2,2,True,OK
+554,243,MAIN,5. Nguyễn Duy Hiển,阮 惟 顯,阮惟顯,Nguyễn Duy Hiển,3,3,True,OK
+555,243,MAIN,6. Phạm Văn Huy,范 文 輝,范文輝,Phạm Văn Huy,3,3,True,OK
+556,243,MAIN,7. Nguyễn Quang Quýnh,阮 光 炯,阮光炯,Nguyễn Quang Quýnh,3,3,True,OK
+557,244,MAIN,8. Phan Trí Hòa,潘 致 和,潘致和,Phan Trí Hòa,3,3,True,OK
+558,244,MAIN,9. Đỗ Hưng Thi,杜 興 詩,杜興詩,Đỗ Hưng Thi,3,3,True,OK
+559,244,MAIN,10. Cù Văn Tín,瞿 文 信,瞿文信,Cù Văn Tín,3,3,True,OK
+560,244,MAIN,11. Nguyễn Văn Sĩ,阮 文 仕,阮文仕,Nguyễn Văn Sĩ,3,3,True,OK
+561,244,MAIN,12. Trần Văn Gia,陳 文 嘉,陳文嘉,Trần Văn Gia,3,3,True,OK
+562,245,MAIN,13. Trần Mẫn,陳 敏,陳敏,Trần Mẫn,2,2,True,OK
+563,245,MAIN,14. Lê Văn Chân,黎 文 真,黎文真,Lê Văn Chân,3,3,True,OK
+564,245,MAIN,15. Mai Đức Hằng,枚 德 恒,枚德恒,Mai Đức Hằng,3,3,True,OK
+565,245,ALT_NAME,(Sau đổi thành Mai Đức Thường ),枚 德 常,枚德常,Mai Đức Thường,3,3,True,OK
+566,245,MAIN,16. Nguyễn Hữu Thành,阮 有 成,阮有成,Nguyễn Hữu Thành,3,3,True,OK
+567,245,MAIN,17. Hoàng Hưu,黃 烋,黃烋,Hoàng Hưu,2,2,True,OK
+568,246,MAIN,18. Nguyễn Tất Phong,阮 必 豐,阮必豐,Nguyễn Tất Phong,3,3,True,OK
+569,246,MAIN,19. Phan Văn Sưởng,潘 文 敞,潘文敞,Phan Văn Sưởng,3,3,True,OK
+570,246,MAIN,20. Nguyễn Văn Hành,阮 文 衡,阮文衡,Nguyễn Văn Hành,3,3,True,OK
+571,246,MAIN,21. Chu Duy Vị,朱 維 位,朱維位,Chu Duy Vị,3,3,True,OK
+572,246,MAIN,22. Nguyễn Chánh Nghị,阮 正 誼,阮正誼,Nguyễn Chánh Nghị,3,3,True,OK
+573,247,MAIN,23. Nguyễn Văn Thạnh,阮 文 盛,阮文盛,Nguyễn Văn Thạnh,3,3,True,OK
+574,247,MAIN,24. Võ Duy Ninh,武 維 寧,武維寧,Võ Duy Ninh,3,3,True,OK
+575,247,MAIN,25. Trần Quang Chung,陳 光 鍾,陳光鍾,Trần Quang Chung,3,3,True,OK
+576,247,MAIN,26. Đinh Văn Minh,丁 文 銘,丁文銘,Đinh Văn Minh,3,3,True,OK
+577,248,MAIN,27. Nguyễn Thế Trị,阮 世 治,阮世治,Nguyễn Thế Trị,3,3,True,OK
+578,248,MAIN,1. Lê Doãn Xuân,黎 尹 春,黎尹春,Lê Doãn Xuân,3,3,True,OK
+579,248,MAIN,2. Nguyễn Tường Vĩnh,阮 祥 永,阮祥永,Nguyễn Tường Vĩnh,3,3,True,OK
+580,249,MAIN,3. Hoàng Trọng Tự,黃 仲 嗣,黃仲嗣,Hoàng Trọng Tự,3,3,True,OK
+581,249,MAIN,4. Lê Đức,黎 德,黎德,Lê Đức,2,2,True,OK
+582,249,MAIN,5. Lê Văn Đạt,黎 文 達,黎文達,Lê Văn Đạt,3,3,True,OK
+583,249,MAIN,6. Phạm Chân,范 真,范真,Phạm Chân,2,2,True,OK
+584,249,MAIN,7. Phạm Văn Tuyển,范 文 選,范文選,Phạm Văn Tuyển,3,3,True,OK
+585,250,MAIN,8. Lê Tấn Ích,黎 進 益,黎進益,Lê Tấn Ích,3,3,True,OK
+586,250,MAIN,9. Tạ Kim Vực,謝 金 域,謝金域,Tạ Kim Vực,3,3,True,OK
+587,250,MAIN,10. Trình Nho,程 儒,程儒,Trình Nho,2,2,True,OK
+588,250,MAIN,11. Trần Kinh Vĩ,陳 經 緯,陳經緯,Trần Kinh Vĩ,3,3,True,OK
