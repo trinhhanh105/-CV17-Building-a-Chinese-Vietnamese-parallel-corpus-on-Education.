@@ -5,9 +5,9 @@ PDF_Pages_Viet: P0192 - P0202 (11 pages)
 OCR_Method: Direct Vision-OCR from 300 DPI PNG renders
 
 [PAGE_0203]
-[HEADER_UNTRANSLATED_RULE_1A_BAN1]
+[HEADER_UNTRANSLATED_BAN1]
 黎朝功臣開國大王玉譜錄（乾支第一部上等，國朝禮部尚書官祠正本）
-[/HEADER_UNTRANSLATED_RULE_1A_BAN1]
+[/HEADER_UNTRANSLATED_BAN1]
 粵昔乾坤定位，離坎殊方，分限在天書，翼軫其宿斗。啟封狢國，瀘傘奠厥山河。自雄朝啟運，涇陽王承君父分封之命，為我越帝王之尊。顯應靈通于義嶺，留傳香火于雄山，世世父傳子繼，皆號稱雄王。車書山河一統，是為百粵之祖焉。後人有詩詠云：雄家肇造自涇陽，一統山河十八王。帝子山翁留跡在，億年血食億年香。逮至雄圖十八葉，傳至睿王，無人繼嗣，移寶祚于蜀安陽王。有國終五十年，乃有真定人姓趙名陀舉兵來
 
 [PAGE_0204]
@@ -36,12 +36,12 @@ OCR_Method: Direct Vision-OCR from 300 DPI PNG renders
 
 [PAGE_0212]
 奏入帝庭立廟寫神號以奉，後得寧民。若不知而疎意失禮，必由有咎。」人民父老受命拜謝。忽然醒來，乃行禮奏入帝庭。王聞之大有憐恤，乃追其化，加封為扶國靈應普化顯德保佑大王上等福神，班青錢壹百貫，敕旨頒回許大貝社江潮村立廟於化處，寫神號以奉之，留傳香火萬代無窮，與國同休，永為恆式，德其盛矣。卻說迨至黎太尊文皇帝（諱元競）即位，加封百神敕命，等級有差，乃加封署公美字威聖扶運大王上等福神，
-[UNTRANSLATED_RULE_1A_P0212_END]
+[UNTRANSLATED_P0212_END]
 敕旨頒回許大貝社江潮村立廟寫神號以奉之，留傳萬代，與天地長存。猗歟休哉！
-[/UNTRANSLATED_RULE_1A_P0212_END]
+[/UNTRANSLATED_P0212_END]
 
 [PAGE_0213]
-[UNTRANSLATED_RULE_1A_BAN1_END]
+[UNTRANSLATED_BAN1_END]
 一、追封扶國靈應普化顯德保佑黎明署威聖扶運大王上等福神，准許大貝社江潮村奉事。
 一、奉開生化各席與諱字切禁：美、花、署，與色服行禮，以紅色並禁。
 一、生神正月十六日，禮用上進齋盤、糍菓，下豬雞粢酒，唱歌三日。
@@ -53,12 +53,12 @@ OCR_Method: Direct Vision-OCR from 300 DPI PNG renders
 [PAGE_0214]
 皇朝永佑四年仲冬月吉日，管監百神知殿雄嶺少卿臣阮賢再遵前朝舊正本奉抄。
 八品書吏臣阮重光奉寫。
-[/UNTRANSLATED_RULE_1A_BAN1_END]
+[/UNTRANSLATED_BAN1_END]
 
 [PAGE_0215]
-[HEADER_UNTRANSLATED_RULE_1A_BAN2]
+[HEADER_UNTRANSLATED_BAN2]
 雄睿王朝一位大王玉譜錄（坎支第二部上等，國朝禮部尚書官祠堂正本）
-[/HEADER_UNTRANSLATED_RULE_1A_BAN2]
+[/HEADER_UNTRANSLATED_BAN2]
 初炎帝三世孫帝明生帝宜，既而南巡五嶺，逢一美女，悅而娶之，及返回北國，生下陸續。帝明封陸續為赤鬼國（即我粵也）王，號曰涇陽王，姓稱為鴻龐氏。傳國再世稱貉龍君。龍君娶洞庭僊女嫗姬，生下一胞百卵，挺出百男之祥，都是資質過人，英雄貫世，不勞乳哺而自生長焉。辰龍君久居水府，因謂嫗姬曰：「我是龍種，爾是僊種，雖陰陽之氣合而有子，然方類不同，水火相剋，不可同居。我分五十子從父歸海，主治山河；五十子從母歸山，分國而治。有事相率，毋得相違。」嫗姬以為然，百男亦各相聽受。於是龍
 
 [PAGE_0216]
@@ -84,9 +84,9 @@ OCR_Method: Direct Vision-OCR from 300 DPI PNG renders
 
 [PAGE_0223]
 （即哀牢部主，即雄氏之尊派也）遙聞天壽已耆，而二十男皇子都是僊逢，立嫡無人，乃乘機發動，整飭精兵百萬、饒馬八千，分為五道：
-[UNTRANSLATED_RULE_1A_P0223_ROAD1]
+[UNTRANSLATED_P0223_ROAD1]
 一道從十州漢長瓊涯山路出，
-[/UNTRANSLATED_RULE_1A_P0223_ROAD1]
+[/UNTRANSLATED_P0223_ROAD1]
 一道從布政明靈州出，一道從愛州出，一道從宣光聚龍堡落州出，一道從驩州出海統海門，建立大旗於本州之地，大舉兵來以取其國。邊書告急，一日五至。王乃召傘圓山聖來問計。山聖奏曰：「二千餘年來，賢聖之君十七作，深仁厚澤尚浹人骨髓。而今國富兵疆，陛下威德加於海外。乃蜀主不自保守，敢爾倔強，取敗之幾已明驗矣。臣願代勞聖駕，自擇將才，天下刻日定矣。」王壯其意，許之。山聖與各將俱領命，重重而出。後人有詩詠云：
 
 [PAGE_0224]

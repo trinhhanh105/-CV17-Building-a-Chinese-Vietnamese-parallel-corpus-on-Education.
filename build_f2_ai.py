@@ -1,5 +1,5 @@
 """
-Build marked AI supplement for CV17_02 (Từ Liêm đại khoa lục) — Option 1B + 2A.
+Build marked AI supplement for CV17_02 (Từ Liêm đại khoa lục) — tách tệp và đánh dấu riêng phần AI dịch âm/dịch nghĩa.
 Covers ONLY the 5 Han segments that have NO Vietnamese translation (Lược dịch) in the source book.
 Strictly separated from CV17_02_parallel.tsv/.xlsx (208 human-translated pairs untouched).
 """

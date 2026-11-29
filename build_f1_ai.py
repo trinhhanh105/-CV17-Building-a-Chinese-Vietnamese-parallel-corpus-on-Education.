@@ -1,6 +1,6 @@
 """
 Merge all 6 verified JSON chunks of CV17_01 (Quốc triều hương khoa lục, P0004-P0110)
-into marked AI deliverables (Option 1B + 2A):
+into strictly separated, marked AI deliverables (dịch âm + dịch nghĩa AI cho nguồn đơn ngữ Hán):
   - 02_ocr_tho/CV17_01_ocr_ai_audit.csv
   - 03_text_sach/han_ai.txt, phien_am_ai.txt, viet_ai.txt
   - 04_dong_hang/CV17_01_parallel_AI.tsv, CV17_01_parallel_AI.xlsx

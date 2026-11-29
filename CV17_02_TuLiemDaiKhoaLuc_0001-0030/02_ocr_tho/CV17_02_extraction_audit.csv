@@ -98,11 +98,11 @@
 97,#10 Nguyễn Như Uyên,P0019_R,P0019_R,二甲阮如淵,Nhị giáp Nguyễn Như Uyên,5,5,1.0,,
 98,#10 Nguyễn Như Uyên,P0019_R,P0020_L,下安決社人。,"Người xã Hạ Yên Quyết (Nay thuộc làng cót, phường Yên Hoà)",5,12,2.4,,
 99,#10 Nguyễn Như Uyên,P0019_R,P0020_L,三十三歲中。,Đỗ năm 33 tuổi,5,4,0.8,,
-100,#10 Nguyễn Như Uyên,P0019_R,P0020_L,洪德己亥征盆蠻。,"Năm Kỷ Hợi - Hồng Đức, đi đánh Bồn Man",7,9,1.29,,Loại vế Hán '命為行軍諸名記錄' không có trong Lược dịch theo Quy tắc 1A
+100,#10 Nguyễn Như Uyên,P0019_R,P0020_L,洪德己亥征盆蠻。,"Năm Kỷ Hợi - Hồng Đức, đi đánh Bồn Man",7,9,1.29,,Loại vế Hán '命為行軍諸名記錄' không có trong Lược dịch (chuyển phần thiếu dịch sang tệp AI đánh dấu riêng)
 101,#10 Nguyễn Như Uyên,P0019_R,P0020_L,歷仕吏部尚書。,Làm Quan: thượng thư bộ Lại.,6,6,1.0,,
 102,#10 Nguyễn Như Uyên,P0019_R,P0020_L,掌六部事，兼國子監祭酒，入侍經筵。,"Giữ việc cả sáu bộ, kiêm chức Quốc tử giám Tế tửu, Nhập thị kinh diên.",14,16,1.14,,
 103,#10 Nguyễn Như Uyên,P0019_R,P0020_L,致仕。,Nghỉ hưu,2,2,1.0,,
-104,#11 Nguyễn Lan,P0020_L,P0020_L,三甲阮蘭,Tam giáp Nguyễn Lan,4,4,1.0,,Loại dòng '洪德三年壬辰科一員' chưa được dịch trong Lược dịch theo Quy tắc 1A
+104,#11 Nguyễn Lan,P0020_L,P0020_L,三甲阮蘭,Tam giáp Nguyễn Lan,4,4,1.0,,Loại dòng '洪德三年壬辰科一員' chưa được dịch trong Lược dịch (chuyển phần thiếu dịch sang tệp AI đánh dấu riêng)
 105,#11 Nguyễn Lan,P0020_L,P0020_L,義都社人。,Người xã Nghĩa Đô (nay là phường Nghĩa Đô thuộc quận Cầu Giấy).,4,13,3.25,,
 106,#11 Nguyễn Lan,P0020_L,P0020_L,三十歲中。,Đỗ năm 30 tuổi,4,4,1.0,,
 107,#11 Nguyễn Lan,P0020_L,P0020_L,仕至刑科都給事中。,Làm Quan chức Hình khoa Đô cấp sự trung,8,9,1.12,,
@@ -138,7 +138,7 @@
 137,#17 Nguyễn Minh Điền,P0023_L,P0023_L,洪德二十一年庚戌科一員。,Năm Hồng Đức thứ 21 - Khoa Canh Tuất (1490) - một người,11,11,1.0,,
 138,#17 Nguyễn Minh Điền,P0023_L,P0023_L,三甲阮明鈿,Tam giáp Nguyễn Minh Điền,5,5,1.0,,
 139,#17 Nguyễn Minh Điền,P0023_L,P0023_L,西就社人。,Người xã Tây Tựu,4,4,1.0,,
-140,#17 Nguyễn Minh Điền,P0023_L,P0023_L,三十三歲中，仕至寺卿。,Làm Quan đến Chức Tự Khanh. Đỗ khoa Canh Tuất (1490) năm 33 tuổi.,9,14,1.56,,Gộp 2 vế đảo trật tự giữa Hán và Việt; loại chú giải chen 'Sách Liệt truyện đăng khoa bị khảo / Tam giáp đồng Tiến sĩ xuất thân' theo 1A
+140,#17 Nguyễn Minh Điền,P0023_L,P0023_L,三十三歲中，仕至寺卿。,Làm Quan đến Chức Tự Khanh. Đỗ khoa Canh Tuất (1490) năm 33 tuổi.,9,14,1.56,,Gộp 2 vế đảo trật tự giữa Hán và Việt; loại chú giải chen 'Sách Liệt truyện đăng khoa bị khảo / Tam giáp đồng Tiến sĩ xuất thân' (không có đối ứng song ngữ)
 141,#18 Nguyễn Vũ,P0023_R,P0023_R,景統二年己未科二員。,Năm Cảnh Thống thứ 2 - Khoa Kỷ Mùi (1499) - hai người,9,11,1.22,,
 142,#18 Nguyễn Vũ,P0023_R,P0023_R,二甲阮瑀,Nhị giáp Nguyễn Vũ,4,4,1.0,,
 143,#18 Nguyễn Vũ,P0023_R,P0023_R,義路社人。,"Người xã Nghĩa Lộ (nay là thôn Nghĩa Lộ, xã Yên Nghĩa)",4,12,3.0,,
@@ -192,18 +192,18 @@
 191,#26 Phạm Lân Định,P0028_R,P0029_L,按是科有阮秉德，年二十二，中三甲。,Năm ấy có Nguyễn Bỉnh Đức tuổi chừng 22 đỗ tam giáp.,14,12,0.86,,
 192,#26 Phạm Lân Định,P0028_R,P0029_L,仕莫至尚書、少傅，兼東閣大學士，廉郡公。,"Quan tới Thượng thư, Thiếu phó, kiêm Đông Các đại học sĩ, tước Liêm quận công.",16,16,1.0,,
 193,#26 Phạm Lân Định,P0028_R,P0029_L,原籍廣德盛光。,"Ông người phường Thịnh Quang, huyện Quảng Đức (nay thuộc quận Đống Đa).",6,13,2.17,,
-194,#26 Phạm Lân Định,P0028_R,P0029_L,屋香梗，今遺塋在槐市村地分，近苗芽壘。,"Ông trú quán ở xã Hương Canh, huyện Từ Liêm, di về gần lũy Miêu Nha thôn Hòe Thị.",16,19,1.19,,Loại '謹附錄之' không có trong Lược dịch theo Quy tắc 1A
+194,#26 Phạm Lân Định,P0028_R,P0029_L,屋香梗，今遺塋在槐市村地分，近苗芽壘。,"Ông trú quán ở xã Hương Canh, huyện Từ Liêm, di về gần lũy Miêu Nha thôn Hòe Thị.",16,19,1.19,,Loại '謹附錄之' không có trong Lược dịch (chuyển phần thiếu dịch sang tệp AI đánh dấu riêng)
 195,#27 Đặng Công Toản,P0029_L,P0029_R,光紹五年庚辰科一員。,Năm quang Thiệu thứ 5 - Khoa Canh Thìn (1520) - một người,9,11,1.22,,Sách in 'quang Thiệu' viết thường chữ q (giữ nguyên mặt chữ sách in)
 196,#27 Đặng Công Toản,P0029_L,P0029_L,三甲鄧公瓚,Tam giáp Đặng Công Toản,5,5,1.0,,
 197,#27 Đặng Công Toản,P0029_L,P0029_R,上安決社人，二十七歲中。,"Quê Thượng An Quyết. Đỗ năm 27 tuổi, tức năm 1520",10,11,1.1,,
-198,#27 Đặng Công Toản,P0029_L,P0029_R,黎亡仕莫。,Lê mất thờ nhà Mạc.,4,5,1.25,,Loại chú thích đơn ngữ '(Sách LTĐK: Đại Việt lịch triều đăng khoa lục).' theo 1A
+198,#27 Đặng Công Toản,P0029_L,P0029_R,黎亡仕莫。,Lê mất thờ nhà Mạc.,4,5,1.25,,Loại chú thích đơn ngữ '(Sách LTĐK: Đại Việt lịch triều đăng khoa lục).' (không có đối ứng song ngữ)
 199,#27 Đặng Công Toản,P0029_L,P0029_R,至刑部左侍郎，行承政使。,Làm quan tới chức Tả thị lang bộ Hình. Hành thừa chánh sứ.,10,13,1.3,,Chuẩn hóa lỗi in '形部' → '刑部'
 200,#27 Đặng Công Toản,P0029_R,P0030_L,原不拔縣泰拔社，進士陳瑾之後。,"Nguyên gốc ở xã Thái Bạt, huyện Bất Bạt, thuộc dòng dõi Tiến sĩ Trần Cẩn.",13,16,1.23,,
 201,#27 Đặng Công Toản,P0029_R,P0030_L,其後一支遷仙遊扶董，鄧公郅登狀元。,"Về sau một chi rời về Tiên Du, Phù Đổng huyện Gia Lâm; có Đặng Công Chất đỗ Trạng nguyên.",15,20,1.33,,Chuẩn hóa phồn thể '迁' → '遷'
 202,#27 Đặng Công Toản,P0029_R,P0030_L,一支遷雲耕，李陳瑻、李陳預登進士。,"Một chi về Vân Canh có Lý Trần Quán, Lý Trần Dự là hai anh em đều đỗ Tiến sĩ (1766 và 1769).",14,23,1.64,,Chuẩn hóa phồn thể '迁' → '遷' và chính tự '預' (Lý Trần Dự)
-203,#27 Đặng Công Toản,P0029_R,P0030_L,一支遷安山，鄧陳顓登進士。,"Một chi về An Sơn (thuộc phủ Quốc Oai), có Đặng Trần Chuyên đỗ tiến sĩ năm 1848.",11,18,1.64,,Chuẩn hóa phồn thể '迁' → '遷'; loại câu chú thích thêm trong ngoặc '(Một chi về Thượng Yên Quyết...)' theo 1A
+203,#27 Đặng Công Toản,P0029_R,P0030_L,一支遷安山，鄧陳顓登進士。,"Một chi về An Sơn (thuộc phủ Quốc Oai), có Đặng Trần Chuyên đỗ tiến sĩ năm 1848.",11,18,1.64,,Chuẩn hóa phồn thể '迁' → '遷'; loại câu chú thích thêm trong ngoặc '(Một chi về Thượng Yên Quyết...)' (không có đối ứng song ngữ)
 204,#28 Nguyễn Trọng Oánh,P0030_L,P0030_R,統元元年癸未科二員。,Năm Thống Nguyên thứ 2 - Khoa thi Quý Mùi (1523) - hai người,9,12,1.33,,"Nguyên bản Hán chép '統元元年' kèm chú thích (*) sửa là nhị niên, Lược dịch dùng 'thứ 2'"
 205,#28 Nguyễn Trọng Oánh,P0030_L,P0030_L,二甲阮仲瑩,Nhị giáp Nguyễn Trọng Oánh,5,5,1.0,,
 206,#28 Nguyễn Trọng Oánh,P0030_L,P0030_R,永畿社人，屋香梗。,"Người xã Vĩnh Kỳ, làm nhà ở Hương Canh.",7,9,1.29,,
-207,#28 Nguyễn Trọng Oánh,P0030_L,P0030_R,仕至奉天府尹，伯爵。,Quan: Phụng Thiên Phủ Doãn. Tước bá.,8,7,0.88,,Loại chú thích đơn ngữ 'Không ghi ngày tháng sinh tử.' và 'Hậu duệ là ông Nguyễn Trọng Nhâm (Xuân Thuỷ)' theo 1A
+207,#28 Nguyễn Trọng Oánh,P0030_L,P0030_R,仕至奉天府尹，伯爵。,Quan: Phụng Thiên Phủ Doãn. Tước bá.,8,7,0.88,,Loại chú thích đơn ngữ 'Không ghi ngày tháng sinh tử.' và 'Hậu duệ là ông Nguyễn Trọng Nhâm (Xuân Thuỷ)' (không có đối ứng song ngữ)
 208,#28 Nguyễn Trọng Oánh,P0030_L,P0030_R,仁安之父。,Là cha của Nhân An (Tam giáp Tiến sĩ),4,9,2.25,,

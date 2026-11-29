@@ -10,7 +10,7 @@
     * `P0004–P0038`: Khối *Quyển thủ* (Tựa Hoàng Cao Khải, Tiểu dẫn Cao Xuân Dục, *Thiên Nam khoa cử tổng luận*, *Thiên Nam tiền triều hương hội khoa thứ thí pháp lược biên*, và 9 mục *Phàm lệ*).
     * `P0039–P0051`: Khối *Mục lục* (niên biểu đủ 38 khoa thi Hương từ Gia Long 1807 đến Thành Thái 1891, tổng 3.980 vị).
     * `P0051–P0110`: Khối *Quyển 1* (danh sách Cử nhân, khảo quan, quê quán, quan chức, thân tộc từ Gia Long 6 Đinh Mão 1807 đến Minh Mệnh 12 Tân Mão 1831).
-* **Quy chuẩn xử lý theo yêu cầu bổ sung của giảng viên (Phương án 1B + 2A):**
+* **Quy chuẩn xử lý theo yêu cầu bổ sung của giảng viên (tách tệp và đánh dấu riêng phần AI dịch âm – dịch nghĩa):**
   * Do tệp nguồn là **100% đơn ngữ chữ Hán cổ (0 trang tiếng Việt)**, toàn bộ 104 trang nội dung được Vision-OCR và dùng AI **dịch âm (phiên âm Hán–Việt)** + **dịch nghĩa**, **ĐÁNH DẤU RIÊNG** nhãn `[AI_DICH_KHONG_CO_BAN_VIET]` và lưu hoàn toàn tách biệt trong bộ tệp `_AI`:
     * `03_text_sach/han_ai.txt`, `phien_am_ai.txt`, `viet_ai.txt`
     * `04_dong_hang/CV17_01_parallel_AI.tsv` & `CV17_01_parallel_AI.xlsx` (sheet `AI_DICH_AM_NGHIA`, **1.115 dòng**)

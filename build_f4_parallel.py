@@ -149,7 +149,7 @@ def clean_viet_name(viet_raw: str, pno: int) -> tuple[str, str]:
 
 
 def clean_han_text(han_str: str) -> str:
-    """Phương án A: giữ chữ Hán chuẩn và viết liền không khoảng trắng."""
+    """Chuẩn hóa vế Hán: giữ chữ Hán chuẩn và viết liền không khoảng trắng."""
     return "".join(CJK_RE.findall(han_str))
 
 

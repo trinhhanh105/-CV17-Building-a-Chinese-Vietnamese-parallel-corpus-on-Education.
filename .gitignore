@@ -7,6 +7,7 @@ __pycache__/
 # Non-deliverable root files (excluded per Section 5 of BAO_CAO_TONG_KET_CV17_Group_1.md)
 /BAO_CAO_NGHIEM_THU_CV17.md
 /check_pages.py
+/DEMO/
 
 # Office / OS / IDE temporary files
 ~$*.xlsx

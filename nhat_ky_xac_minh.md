@@ -1,7 +1,7 @@
 # NHẬT KÝ XÁC MINH CẶP NGUỒN — ĐỀ TÀI [CV17]
 **Tên đề tài:** Building a Chinese-Vietnamese parallel corpus on Education  
 **Phạm vi dự án:** 5 tác phẩm lịch sử/giáo dục (tổng cộng 835 trang PDF)  
-**Trạng thái:** **HOÀN TẤT 100% (5/5 TÁC PHẨM)** theo đúng yêu cầu bổ sung của giảng viên (**Phương án 1B + 2A**):
+**Trạng thái:** **HOÀN TẤT 100% (5/5 TÁC PHẨM)** theo yêu cầu phân tách nguồn dịch của giảng viên *(giữ nguyên bản dịch gốc đối với văn bản có sẵn tiếng Việt; tách tệp và đánh dấu riêng phần AI dịch âm/dịch nghĩa đối với các đoạn chữ Hán thiếu tiếng Việt)*:
 * **Bộ bản dịch gốc (0% AI):** **1.821 cặp** (`CV17_02` 208 + `CV17_03` 276 + `CV17_04` 588 + `CV17_05` 749) — tuyệt đối không dùng AI dịch khi có sẵn bản dịch tiếng Việt.
 * **Bộ bổ sung AI đánh dấu riêng (`[AI_DICH_KHONG_CO_BAN_VIET]`):** **1.198 dòng** có đủ *Dịch âm (AI)* + *Dịch nghĩa (AI)* (`CV17_01` 1.115 + `CV17_02` 8 + `CV17_05` 75), tách tệp riêng hoàn toàn (`_parallel_AI.xlsx/.tsv`).
 * **Tổng cộng toàn dự án:** **3.019 bản ghi** (`46.915` chữ Hán / `56.746` từ Việt) — **`0` lỗi kỹ thuật** (`verify_all_cv17.py` PASSED 100%).

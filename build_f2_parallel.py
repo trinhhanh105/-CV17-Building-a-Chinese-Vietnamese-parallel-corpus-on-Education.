@@ -23,9 +23,9 @@ OUT_XLSX = BASE_DIR / "04_dong_hang/CV17_02_parallel.xlsx"
 AUDIT_CSV = OCR_DIR / "CV17_02_extraction_audit.csv"
 
 # Format: (section, han_page, viet_page, han, viet, note)
-# Rules: 1A (strictly bilingual; exclude Phiên âm, front matter, untranslated Han, monolingual notes, #29 cut-off)
-#        2A (Classical Chinese punctuation, no spaces in Han)
-#        3B (minimal complete standalone clauses)
+# Quy chuẩn: Chỉ giữ nội dung song ngữ có thật (loại mở đầu, Phiên âm, chú thích đơn ngữ, đoạn Hán thiếu Lược dịch)
+#            Bổ sung dấu câu Văn ngôn chuẩn, viết liền không khoảng trắng ở vế Hán
+#            Tách câu ghép dài thành các mệnh đề hoàn chỉnh tối giản
 #        No unbalanced quotes; faithful to original printed Vietnamese text.
 PAIRS = [
     # ==================== #1 TÔ HIẾN THÀNH ====================
@@ -363,7 +363,7 @@ PAIRS = [
     ("#10 Nguyễn Như Uyên", "P0019_R", "P0020_L",
      "洪德己亥征盆蠻。",
      "Năm Kỷ Hợi - Hồng Đức, đi đánh Bồn Man",
-     "Loại vế Hán '命為行軍諸名記錄' không có trong Lược dịch theo Quy tắc 1A"),
+     "Loại vế Hán '命為行軍諸名記錄' không có trong Lược dịch (chuyển phần thiếu dịch sang tệp AI đánh dấu riêng)"),
     ("#10 Nguyễn Như Uyên", "P0019_R", "P0020_L",
      "歷仕吏部尚書。",
      "Làm Quan: thượng thư bộ Lại.", ""),
@@ -378,7 +378,7 @@ PAIRS = [
     ("#11 Nguyễn Lan", "P0020_L", "P0020_L",
      "三甲阮蘭",
      "Tam giáp Nguyễn Lan",
-     "Loại dòng '洪德三年壬辰科一員' chưa được dịch trong Lược dịch theo Quy tắc 1A"),
+     "Loại dòng '洪德三年壬辰科一員' chưa được dịch trong Lược dịch (chuyển phần thiếu dịch sang tệp AI đánh dấu riêng)"),
     ("#11 Nguyễn Lan", "P0020_L", "P0020_L",
      "義都社人。",
      "Người xã Nghĩa Đô (nay là phường Nghĩa Đô thuộc quận Cầu Giấy).", ""),
@@ -503,7 +503,7 @@ PAIRS = [
     ("#17 Nguyễn Minh Điền", "P0023_L", "P0023_L",
      "三十三歲中，仕至寺卿。",
      "Làm Quan đến Chức Tự Khanh. Đỗ khoa Canh Tuất (1490) năm 33 tuổi.",
-     "Gộp 2 vế đảo trật tự giữa Hán và Việt; loại chú giải chen 'Sách Liệt truyện đăng khoa bị khảo / Tam giáp đồng Tiến sĩ xuất thân' theo 1A"),
+     "Gộp 2 vế đảo trật tự giữa Hán và Việt; loại chú giải chen 'Sách Liệt truyện đăng khoa bị khảo / Tam giáp đồng Tiến sĩ xuất thân' (không có đối ứng song ngữ)"),
 
     # ==================== #18 NGUYỄN VŨ ====================
     ("#18 Nguyễn Vũ", "P0023_R", "P0023_R",
@@ -692,7 +692,7 @@ PAIRS = [
     ("#26 Phạm Lân Định", "P0028_R", "P0029_L",
      "屋香梗，今遺塋在槐市村地分，近苗芽壘。",
      "Ông trú quán ở xã Hương Canh, huyện Từ Liêm, di về gần lũy Miêu Nha thôn Hòe Thị.",
-     "Loại '謹附錄之' không có trong Lược dịch theo Quy tắc 1A"),
+     "Loại '謹附錄之' không có trong Lược dịch (chuyển phần thiếu dịch sang tệp AI đánh dấu riêng)"),
 
     # ==================== #27 ĐẶNG CÔNG TOẢN ====================
     ("#27 Đặng Công Toản", "P0029_L", "P0029_R",
@@ -708,7 +708,7 @@ PAIRS = [
     ("#27 Đặng Công Toản", "P0029_L", "P0029_R",
      "黎亡仕莫。",
      "Lê mất thờ nhà Mạc.",
-     "Loại chú thích đơn ngữ '(Sách LTĐK: Đại Việt lịch triều đăng khoa lục).' theo 1A"),
+     "Loại chú thích đơn ngữ '(Sách LTĐK: Đại Việt lịch triều đăng khoa lục).' (không có đối ứng song ngữ)"),
     ("#27 Đặng Công Toản", "P0029_L", "P0029_R",
      "至刑部左侍郎，行承政使。",
      "Làm quan tới chức Tả thị lang bộ Hình. Hành thừa chánh sứ.",
@@ -727,7 +727,7 @@ PAIRS = [
     ("#27 Đặng Công Toản", "P0029_R", "P0030_L",
      "一支遷安山，鄧陳顓登進士。",
      "Một chi về An Sơn (thuộc phủ Quốc Oai), có Đặng Trần Chuyên đỗ tiến sĩ năm 1848.",
-     "Chuẩn hóa phồn thể '迁' → '遷'; loại câu chú thích thêm trong ngoặc '(Một chi về Thượng Yên Quyết...)' theo 1A"),
+     "Chuẩn hóa phồn thể '迁' → '遷'; loại câu chú thích thêm trong ngoặc '(Một chi về Thượng Yên Quyết...)' (không có đối ứng song ngữ)"),
 
     # ==================== #28 NGUYỄN TRỌNG OÁNH ====================
     ("#28 Nguyễn Trọng Oánh", "P0030_L", "P0030_R",
@@ -743,7 +743,7 @@ PAIRS = [
     ("#28 Nguyễn Trọng Oánh", "P0030_L", "P0030_R",
      "仕至奉天府尹，伯爵。",
      "Quan: Phụng Thiên Phủ Doãn. Tước bá.",
-     "Loại chú thích đơn ngữ 'Không ghi ngày tháng sinh tử.' và 'Hậu duệ là ông Nguyễn Trọng Nhâm (Xuân Thuỷ)' theo 1A"),
+     "Loại chú thích đơn ngữ 'Không ghi ngày tháng sinh tử.' và 'Hậu duệ là ông Nguyễn Trọng Nhâm (Xuân Thuỷ)' (không có đối ứng song ngữ)"),
     ("#28 Nguyễn Trọng Oánh", "P0030_L", "P0030_R",
      "仁安之父。",
      "Là cha của Nhân An (Tam giáp Tiến sĩ)", ""),

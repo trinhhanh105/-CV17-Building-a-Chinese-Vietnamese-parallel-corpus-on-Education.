@@ -188,7 +188,7 @@ for code, folder, expected_n in AI_WORKS:
 
 print("-" * 82)
 print(f"TỔNG BẢN DỊCH GỐC (0% AI)       : {orig_pairs:5,d} cặp ({orig_uniq:,d} duy nhất) | {orig_cjk:6,d} CJK | {orig_vw:6,d} từ Việt")
-print(f"TỔNG AI ĐÁNH DẤU RIÊNG (1B+2A)  : {ai_rows:5,d} dòng (dịch âm + nghĩa)     | {ai_cjk:6,d} CJK | {ai_vw:6,d} từ Việt")
+print(f"TỔNG AI ĐÁNH DẤU RIÊNG (tách tệp): {ai_rows:5,d} dòng (dịch âm + nghĩa)     | {ai_cjk:6,d} CJK | {ai_vw:6,d} từ Việt")
 print(f"TỔNG CỘNG TOÀN DỰ ÁN (5/5 TP)   : {orig_pairs + ai_rows:5,d} bản ghi                   | {orig_cjk + ai_cjk:6,d} CJK | {orig_vw + ai_vw:6,d} từ Việt")
 print(f"TỔNG LỖI KỸ THUẬT               : {len(all_errors)}")
 print("=" * 82)

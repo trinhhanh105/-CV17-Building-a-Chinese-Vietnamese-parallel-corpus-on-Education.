@@ -6,15 +6,15 @@ OCR_Method: Direct Vision-OCR from 300 DPI PNG renders
 Publisher_Note: P0245 and P0246 are identical duplicate photocopies of original leaf [4a]; original leaf [3b] (corresponding to Viet P0230 bottom - P0231 top) was accidentally omitted by the publisher.
 
 [PAGE_0241]
-[HEADER_UNTRANSLATED_RULE_1A_COVER]
+[HEADER_UNTRANSLATED_COVER]
 環龍講武寨神跡
-[/HEADER_UNTRANSLATED_RULE_1A_COVER]
+[/HEADER_UNTRANSLATED_COVER]
 
 [PAGE_0242]
-[HEADER_UNTRANSLATED_RULE_1A_TITLE]
+[HEADER_UNTRANSLATED_TITLE]
 講武寨神跡
 南越陳朝李氏庫娘公主英靈管掌國庫夫人聖母玉譜古錄（國朝禮部正本、女神中部國祭）
-[/HEADER_UNTRANSLATED_RULE_1A_TITLE]
+[/HEADER_UNTRANSLATED_TITLE]
 昔南越雄圖餘裔，迨至東漢、吳、晉、宋、齊、梁凡三百四十九年。及至南天有丁、黎、李、陳四姓開創洪圖，並是南國山河英君出治，自此南北分疆。當間有文書傳云：南國山河南帝居，截然已定在天書。北兵存若來侵犯，枉受徒勞取敗虛。卻說時李朝末造，國勢告修，傳至惠王晚生女，分號曰佛金公主，立為女君，年號昭皇。當間朝政並
 
 [PAGE_0243]
@@ -112,9 +112,9 @@ Publisher_Note: P0245 and P0246 are identical duplicate photocopies of original 
 一、慶賀八月十二日、十月初十日（行禮齋盤、豬、牛亦可，歌唱隨宜）。
 一、聖父聖母各席皆同詣附來格。
 一、諱珠庫切禁，並父母諱字祥跡內並禁，及黃紫色服行禮並禁。
-[UNTRANSLATED_RULE_1A_P0271_NOTE]
+[UNTRANSLATED_P0271_NOTE]
 向上神跡共十五張
-[/UNTRANSLATED_RULE_1A_P0271_NOTE]
+[/UNTRANSLATED_P0271_NOTE]
 
 [PAGE_0272]
 洪福元年正月初十日。

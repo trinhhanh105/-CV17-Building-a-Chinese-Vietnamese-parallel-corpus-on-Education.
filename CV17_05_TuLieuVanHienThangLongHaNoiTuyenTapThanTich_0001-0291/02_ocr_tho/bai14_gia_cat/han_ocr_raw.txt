@@ -3,13 +3,13 @@ Bai: Bai 14 - Xa Gia Cat (Tan Vien Son Thanh)
 PDF_Pages_Han: P0178 - P0191 (14 pages, forward order, 9 cols/page, vertical right-to-left)
 PDF_Pages_Viet: P0170 - P0177 (8 pages)
 OCR_Method: Direct Vision-OCR from 300 DPI PNG renders
-Note_Recension: P0178-P0187 (75%) va P0189-P0191 (15%) doi chieu 1-1 rat sat voi ban dich Viet P0170-P0177. Rieng doan P0188-P0189c1 va P0189c7-c8 la di ban khac giua ban Han (3 anh em cung danh giac, cung phong, lam 1 bai tho ta on, cung hoa tren nui Tan ngay 6/11) va ban Viet (chi 2 anh em, thuy chien Ai Chau, Hung Vuong nhuong ngoi cho Thuc Phan va cung Son Thanh bay ve troi, 2 em tang 4 nen vang + 2 bai tho gia biet, ngay hoa tach 6/7 va 15/2). Cac khoi khong co doi chieu duoc loai khoi 04_dong_hang theo Quy tac 1A nhung giu nguyen van tai day.
+Note_Recension: P0178-P0187 (75%) va P0189-P0191 (15%) doi chieu 1-1 rat sat voi ban dich Viet P0170-P0177. Rieng doan P0188-P0189c1 va P0189c7-c8 la di ban khac giua ban Han (3 anh em cung danh giac, cung phong, lam 1 bai tho ta on, cung hoa tren nui Tan ngay 6/11) va ban Viet (chi 2 anh em, thuy chien Ai Chau, Hung Vuong nhuong ngoi cho Thuc Phan va cung Son Thanh bay ve troi, 2 em tang 4 nen vang + 2 bai tho gia biet, ngay hoa tach 6/7 va 15/2). Cac khoi khong co doi chieu duoc loai khoi 04_dong_hang (không khớp bản dịch gốc, tách riêng dịch bằng AI) nhung giu nguyen van tai day.
 
 [PAGE_0178]
-[HEADER_UNTRANSLATED_RULE_1A]
+[HEADER_UNTRANSLATED]
 三位傘圓山聖玉譜錄
 國朝部禮正本
-[/HEADER_UNTRANSLATED_RULE_1A]
+[/HEADER_UNTRANSLATED]
 昔我越南天肇服疆，分翼軫之山河，北國分封，直向斗牛之分野。自雄啟運，聖祖膺圖，覓峯州形勝之便，峯州勝地建立城都，義嶺形強重修宮殿。父傳子繼二千餘年，皆以雄王為號。傳至睿王，大略雄才，資兼聖哲，承祖肇宗培十七世基圖之盛，內修文教，外備邊方，篤意興平以安中國。當是之時，我越在山西道嘉興府凌霜崗，有一家姓阮〔阮高〕名昌，娶本崗人范氏秀，與
 
 [PAGE_0179]
@@ -20,9 +20,9 @@ Note_Recension: P0178-P0187 (75%) va P0189-P0191 (15%) doi chieu 1-1 rat sat voi
 
 [PAGE_0181]
 二年，三生貴子。卿等宜返回收先人墳墓，明日將來，我必許之。」兩公大喜，即拜別老翁，返回家員收親母遺骸。明日寅時就于山嶺，已見老翁先坐。兩公行禮拜見。老翁照羅盤點穴葬之。
-[UNTRANSLATED_RULE_1A_P0181]
+[UNTRANSLATED_P0181]
 當葬之時，天地晦冥，忽見黃龍騰上空去，一皆驚懼。
-[/UNTRANSLATED_RULE_1A_P0181]
+[/UNTRANSLATED_P0181]
 葬訖，兩公未及拜謝，則老翁忽不見矣。自此兩公返回家居，未及二年，果見兩家夫人一皆有孕。至期滿月，於丙寅年春天正月初七日，兄家夫人生下一男，弟家夫人則生一胞，破出二男，都是神丰俊整，氣宇軒昂，異出常人萬萬。兩
 
 [PAGE_0182]
@@ -44,33 +44,33 @@ Note_Recension: P0178-P0187 (75%) va P0189-P0191 (15%) doi chieu 1-1 rat sat voi
 臣願代勞聖駕，舉擇將才，天下刻日定矣。」王壯其意，許之，拜山聖為兼掌五道大將軍，領元帥印，權掌水步二軍，許隨才授任。山聖奉命，拜謝王前，與各諸將分道進擊。那時山聖與左都臺崇公、右都臺顯公同舉兵直抵玉關。山聖乃口一律云：征師堂堂出開玉，三運如一沒毫端。千里馳千里念驅千念，一重離別一重山。（原稿倒寫第三聯在前）馬蹄空使風輕力，虎帳休嫌雪瘦顏。劍弓自古英雄事，擔了艱難不覺寒。
 
 [PAGE_0188]
-[RECENSION_DIVERGENT_RULE_1A_P0188_PART1]
+[RECENSION_DIVERGENT_P0188_PART1]
 吟訖，三公引兵而進，直抵賊屯，合力大戰賊軍，賊敗走。三公乘勝遠鬭，斬獲蜀將於馬上，餘黨悉平。
-[/RECENSION_DIVERGENT_RULE_1A_P0188_PART1]
+[/RECENSION_DIVERGENT_P0188_PART1]
 睿王聞之大喜，頒詔召回，賞勞功臣，褒將士，等級有差。乃封俊公為傘圓山聖國主大王，
-[RECENSION_DIVERGENT_RULE_1A_P0188_PART2]
+[RECENSION_DIVERGENT_P0188_PART2]
 崇公為傘圓山左聖大王，顯公為傘山右聖大王。三公領命拜謝帝前，爰賦一詩云：帝憐臣子錫恩榮，兄弟三人共大成。忠孝一心千古在，兒孫鐘鼎滿門庭。吟訖，三公奏請週遊天下，帝許之。於是三公歷山川
-[/RECENSION_DIVERGENT_RULE_1A_P0188_PART2]
+[/RECENSION_DIVERGENT_P0188_PART2]
 
 [PAGE_0189]
-[RECENSION_DIVERGENT_RULE_1A_P0189_TOP]
+[RECENSION_DIVERGENT_P0189_TOP]
 間覓風水。
-[/RECENSION_DIVERGENT_RULE_1A_P0189_TOP]
+[/RECENSION_DIVERGENT_P0189_TOP]
 時或琴敲竹舞，詩書對陟乾坤；鳳樂鸞歌，聲色蓬萊趣。三葉主張風月，五湖釣錠之仙蹤；鏡雙眸景會煙霞，萬象雲帲之故步。水之清，山之秀，歸來半袖乾坤；西之聖，北之神，出入一天風景。一日往至山西道嘉興府凌霜崗，三公返回家居，大宰牛牢，行禮致祭家堂先祖。事訖，登于傘圓山，方至山嶺，忽見天地晦冥，日中似夜，四面多有咆哮虎叫之聲。
-[RECENSION_DIVERGENT_RULE_1A_P0189_BOT]
+[RECENSION_DIVERGENT_P0189_BOT]
 三公一時俱變矣。帝聞之，憐其有功於國，贈封敕旨，
-[/RECENSION_DIVERGENT_RULE_1A_P0189_BOT]
+[/RECENSION_DIVERGENT_P0189_BOT]
 詔傳天下何所地方，前日諸公所有設立生祠及所居鄉
 
 [PAGE_0190]
 屯營者，皆詣京城迎敕回民奉事。此間共得一百七十二所。自此以後，祈晴禱雨，稔著靈應。歷丁、黎、李、陳四姓開創洪圖，常有護國救民，故多有帝王加封美字上等福神，億年血食，與國同休，綿綿延延，永為恒式，不可泯也。猗歟休哉！
 一、正月初七日，三位同生。禮用上齋盤花菓茶餅等物，下黑豬粢酒等物（原稿「粢」作左禾右次），唱歌一日止。
-[RECENSION_DIVERGENT_RULE_1A_P0190_P0191_DEATH_DATE]
+[RECENSION_DIVERGENT_P0190_P0191_DEATH_DATE]
 一、十一月初六日，三位化日。
 
 [PAGE_0191]
 禮用上齋盤，下黑豬粢酒等物。
-[/RECENSION_DIVERGENT_RULE_1A_P0190_P0191_DEATH_DATE]
+[/RECENSION_DIVERGENT_P0190_P0191_DEATH_DATE]
 一、十二月十五日，大慶賀。禮用上齋盤，下牛牢黑豬粢酒等物，唱歌五日。
 洪福元年仲夏月吉日。
 翰林院東閣大學士臣阮炳奉撰。

@@ -1,5 +1,5 @@
 """
-Build marked AI supplement for CV17_05 (Tuyển tập thần tích Thăng Long - Hà Nội) — Option 1B + 2A.
+Build marked AI supplement for CV17_05 (Tuyển tập thần tích Thăng Long - Hà Nội) — tách tệp và đánh dấu riêng phần AI dịch âm/dịch nghĩa.
 Covers ONLY the Han blocks/appendices that have NO Vietnamese translation in the source book:
   - Bài 02: P0080-P0089 (5 đạo sắc phong triều Nguyễn)
   - Bài 07: P0121-P0125 (Văn tế Từ Đạo Hạnh của Phùng Khắc Khoan + Thần tích Đỗ Cảnh Thạc)
@@ -345,14 +345,14 @@ AI_RECORDS = [
         "吟訖，三公引兵而進，直抵賊屯，合力大戰賊軍，賊敗走。三公乘勝遠鬭，斬獲蜀將於馬上，餘黨悉平。",
         "Ngâm ngật, tam công dẫn binh nhi tiến, trực để tặc đồn, hợp lực đại chiến tặc quân, tặc bại tẩu. Tam công thừa thắng viễn đấu, trảm hoạch Thục tướng ư mã thượng, dư đảng tất bình.",
         "Ngâm xong, ba ông dẫn quân tiến thẳng đến đồn giặc, hợp lực đánh lớn với quân giặc khiến giặc thua chạy. Ba ông thừa thắng truy kích đánh xa, chém chết tướng Thục ngay trên lưng ngựa, dư đảng đều bị dẹp yên.",
-        "Bài 14 — P0188 (Vùng dị bản 1 bị loại theo 1A)"
+        "Bài 14 — P0188 (Vùng dị bản 1 không khớp bản dịch gốc, tách riêng dịch bằng AI)"
     ),
     (
         "P0188",
         "崇公為傘圓山左聖大王，顯公為傘山右聖大王。三公領命拜謝帝前，爰賦一詩云：「帝憐臣子錫恩榮，兄弟三人共大成。忠孝一心千古在，兒孫鐘鼎滿門庭。」",
         "Sùng công vi Tản Viên Sơn Tả Thánh Đại Vương, Hiển công vi Tản Sơn Hữu Thánh Đại Vương. Tam công lĩnh mệnh bái tạ đế tiền, viên phú nhất thi vân: \"Đế lân thần tử tích ân vinh, Huynh đệ tam nhân cộng đại thành. Trung hiếu nhất tâm thiên cổ tại, Nhi tôn chung đỉnh mãn môn đình.\"",
         "Phong Sùng công là Tản Viên Sơn Tả Thánh Đại Vương, Hiển công là Tản Sơn Hữu Thánh Đại Vương. Ba ông lĩnh mệnh bái tạ trước vua, bèn làm một bài thơ rằng: \"Vua thương bề tôi ban ơn vinh, Anh em ba người cùng thành công lớn. Một lòng trung hiếu còn mãi nghìn thu, Con cháu chung đỉnh đầy cửa nhà.\"",
-        "Bài 14 — P0188 (Vùng dị bản 2 bị loại theo 1A)"
+        "Bài 14 — P0188 (Vùng dị bản 2 không khớp bản dịch gốc, tách riêng dịch bằng AI)"
     ),
     (
         "P0188-P0189",
@@ -366,14 +366,14 @@ AI_RECORDS = [
         "三公一時俱變矣。帝聞之，憐其有功於國，贈封敕旨。",
         "Tam công nhất thời câu biến hỹ. Đế văn chi, lân kỳ hữu công ư quốc, tặng phong sắc chỉ.",
         "Ba ông cùng hóa trong một lúc. Nhà vua nghe tin, thương tiếc công lao với nước, bèn ban sắc chỉ tặng phong.",
-        "Bài 14 — P0189 (Vùng dị bản 3 bị loại theo 1A)"
+        "Bài 14 — P0189 (Vùng dị bản 3 không khớp bản dịch gốc, tách riêng dịch bằng AI)"
     ),
     (
         "P0190-P0191",
         "一、十一月初六日，三位化日。禮用上齋盤，下黑豬粢酒等物。",
         "Nhất, thập nhất nguyệt sơ lục nhật, tam vị hóa nhật. Lễ dụng thượng trai bàn, hạ hắc trư tư tửu đẳng vật.",
         "Một là ngày mồng 6 tháng 11, ngày hóa của ba vị. Lễ vật trên dùng mâm chay, dưới dùng lợn đen, xôi rượu cùng các lễ phẩm.",
-        "Bài 14 — P0190-P0191 (Vùng dị bản ngày hóa bị loại theo 1A)"
+        "Bài 14 — P0190-P0191 (Vùng dị bản ngày hóa không khớp bản dịch gốc, tách riêng dịch bằng AI)"
     ),
 
     # ==================== BÀI 15: PHẦN HÁN CHƯA DỊCH (P0212-P0215, P0223) ====================
